@@ -1,0 +1,19 @@
+{
+  "slug": "beisbolradar-rd",
+  "name": "BéisbolRadar RD",
+  "headline": "La pelota dominicana.\nEn números.",
+  "subtitle": "Jugadores · Historia · Estadísticas",
+  "bg": "#173452",
+  "accent": "#a8d8ff",
+  "mark": "BR",
+  "public": "public",
+  "image": "social-card.png",
+  "pages": [
+    "index.html",
+    "es/index.html",
+    "en/index.html",
+    "de/index.html",
+    "fr/index.html",
+    "it/index.html"
+  ]
+}
