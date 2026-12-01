@@ -15,10 +15,10 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: Audit artifact retention policy (advisory)
-        run: python3 .github/website-standards/check-policy.py .
         with:
           persist-credentials: false
+      - name: Audit artifact retention policy (advisory)
+        run: python3 .github/website-standards/check-policy.py .
       - run: python3 scripts/verify_history.py public/data
       - run: python3 -m unittest discover -s tests -v
       - run: node --check public/app.js && node --check public/stats.js
