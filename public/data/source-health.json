@@ -1,0 +1,55 @@
+{
+  "archiveThrough": 2025,
+  "mode": "official-links-only",
+  "automaticUpdates": false,
+  "lastSuccessfulUpdate": null,
+  "lastAttempt": null,
+  "lastError": null,
+  "sources": [
+    {
+      "url": "https://lidom.com/estadisticas/resultados/",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://lidom.com/estadisticas/posiciones/",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://lidom.com/estadisticas/calendario/",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://lidom.com/estadisticas/",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://www.mlb.com/scores",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://www.mlb.com/standings/2026/regular-season",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://www.mlb.com/schedule",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://lidom.com/",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    },
+    {
+      "url": "https://www.mlb.com/news",
+      "redistributionApproved": false,
+      "status": "not_monitored"
+    }
+  ]
+}
