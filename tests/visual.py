@@ -33,9 +33,10 @@ try:
      if lang in ('es','de'): page.screenshot(path=f'visual-review/{lang}-{width}-{theme}-home.png',full_page=True)
      page.locator('#player-query').fill('Fernando Abad')
      page.locator('.search-panel button').click()
-     page.locator('tbody button',has_text='Fernando Abad').wait_for()
+     page.locator('tbody a',has_text='Fernando Abad').wait_for()
      assert page.locator('tbody tr').count()==1
-     page.locator('tbody button').click()
+     page.locator('tbody a').click()
+     page.locator('.profile-hero h2').wait_for()
      assert page.locator('h2').inner_text()=='Fernando Abad'
      assert page.locator('.profile-metrics strong').all_inner_texts()==['11','406','9','292']
      assert page.locator('.scroll-hint').count()==2

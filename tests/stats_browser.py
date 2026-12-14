@@ -15,11 +15,23 @@ try:
     page.goto('http://127.0.0.1:8766/'+lang+'/players/')
     search=page.locator('input[type=search]')
     search.fill('  Abad   Fernando  ')
-    page.locator('tbody button',has_text='Fernando Abad').click()
+    page.locator('tbody a',has_text='Fernando Abad').click()
+    assert page.url.endswith('/players/?id=abadfe01')
+    page.reload()
+    page.locator('.profile-hero h2').wait_for()
+    assert page.locator('.tools nav a[lang=de]').get_attribute('href').endswith('/de/players/?id=abadfe01')
     assert page.locator('h2').inner_text()=='Fernando Abad'
     assert page.locator('table').count()==2
     page.locator('table').first.locator('th button').first.click()
     assert page.locator('table').first.locator('tbody tr').count()>1
+    page.goto('http://127.0.0.1:8766/'+lang+'/players/?q=Fernando+Abad')
+    page.locator('.player-filters select').first.select_option('2010')
+    page.locator('.player-filters select').last.select_option('pitching')
+    assert page.locator('tbody a',has_text='Fernando Abad').count()==1
+    assert page.locator('tbody tr').first.locator('td').nth(1).inner_text()=='22'
+    page.locator('.player-filters select').first.select_option('2025')
+    assert page.locator('tbody a',has_text='Fernando Abad').count()==0
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.goto('http://127.0.0.1:8766/'+lang+'/mlb/')
     page.locator('input[type=search]').fill('20250318')
     page.locator('tbody tr').first.wait_for()
