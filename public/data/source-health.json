@@ -32,7 +32,7 @@
       "status": "not_monitored"
     },
     {
-      "url": "https://www.mlb.com/standings/2026/regular-season",
+      "url": "https://www.mlb.com/standings",
       "redistributionApproved": false,
       "status": "not_monitored"
     },
@@ -42,7 +42,7 @@
       "status": "not_monitored"
     },
     {
-      "url": "https://lidom.com/",
+      "url": "https://lidom.com/ultimas-noticias.html",
       "redistributionApproved": false,
       "status": "not_monitored"
     },
