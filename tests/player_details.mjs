@@ -13,3 +13,7 @@ assert.equal(safeLink('javascript:alert(1)','www.mlb.com','/video/'),null);
 for(const p of players) for(const lang of ['es','en','de','fr','it']){const html=details(p,lang);assert.ok(html.includes('<dl>')&&!html.includes('undefined'));if(['martipe02','ortizda01','maricju01'].includes(p.id)){assert.ok(html.includes('https://baseballhall.org/hall-of-famers/'));assert.ok(html.includes('https://www.mlb.com/video/'));assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:'));}}
 assert.ok(!details({...players[0],birthDate:'<script>'},'es').includes('<script>'));
 console.log('Player detail checks completed for '+players.length*5+' language/player combinations');
+
+assert.equal(statValue({BB:10,IPouts:90},'BB/9'),'3.00');
+assert.equal(statValue({SO:30,BB:10},'K/BB'),'3.00');
+assert.equal(statValue({SO:30,BB:0},'K/BB'),null);

@@ -72,7 +72,7 @@ const curated={
     "birthDate": "1971-10-25",
     "bio": "https://baseballhall.org/hall-of-famers/martinez-pedro",
     "video": "https://www.mlb.com/video/hhm-pedro-martinez-s-hof-career",
-    "photo": "https://commons.wikimedia.org/wiki/File:Pedro_Mart%C3%ADnez_and_Juan_Marichal_(20108435361).jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pedro_Martinez_HOF.jpg",
     "author": "Arturo Pardavila III",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
@@ -89,7 +89,7 @@ const curated={
   },
   "maricju01": {
     "name": "Juan Marichal",
-    "birthYear": "1937",
+    "birthDate": "1937-10-20",
     "bio": "https://baseballhall.org/hall-of-famers/marichal-juan",
     "video": "https://www.mlb.com/video/hof-bio-juan-marichal-c3979059",
     "photo": "https://commons.wikimedia.org/wiki/File:Juan_Marichal_2015_(cropped).jpg",
@@ -100,6 +100,6 @@ const curated={
 };
 function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function safeLink(v,host,prefix){return typeof v==="string"&&v.startsWith("https://"+host+prefix)&&!/[\\\s<>"'?#]/.test(v)&&!v.includes("..")?v:null}
-function statValue(s,k){if(!s)return null;const ratio=(a,b,factor,places)=>Number.isFinite(s[a])&&Number.isFinite(s[b])&&s[b]>0?(s[a]*factor/s[b]).toFixed(places):null;if(k==="AVG")return ratio("H","AB",1,3);if(k==="ERA")return ratio("ER","IPouts",27,2);if(k==="K/9")return ratio("SO","IPouts",27,2);if(k==="IP")return Number.isSafeInteger(s.IPouts)&&s.IPouts>=0?Math.floor(s.IPouts/3)+"."+s.IPouts%3:null;return s[k]??null}
-function details(p,lang){const c=captions[lang], years=Object.keys(p.seasons).map(Number).sort((a,b)=>a-b);const m=curated[p.id]?.name===p.name?curated[p.id]:null;const date=p.birthDate||m?.birthDate||m?.birthYear||c[8];const f=[[c[1],date],[c[2],years[0]],[c[3],years.at(-1)],[c[4],years.length]].map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v??c[8])}</dd>`).join("");const link=(v,h,pre,label)=>{const u=safeLink(v,h,pre);return u?`<li><a href="${esc(u)}" rel="noopener noreferrer">${esc(label)}</a></li>`:""};let links="";if(m){links=link(m.bio,"baseballhall.org","/hall-of-famers/",c[5])+link(m.video,"www.mlb.com","/video/",c[6])+link(m.photo,"commons.wikimedia.org","/wiki/File:",`${c[7]} — ${m.author} · ${m.license}`)+link(m.licenseUrl,"creativecommons.org","/licenses/",m.license);}return `<section><h2>${esc(c[0])}</h2><dl>${f}</dl><p>${esc(c[9])}</p>${links?`<ul>${links}</ul>`:`<p>${esc(c[10])}</p>`}</section>`}
+function statValue(s,k){if(!s)return null;const ratio=(a,b,factor,places)=>Number.isFinite(s[a])&&Number.isFinite(s[b])&&s[b]>0?(s[a]*factor/s[b]).toFixed(places):null;if(k==="AVG")return ratio("H","AB",1,3);if(k==="ERA")return ratio("ER","IPouts",27,2);if(k==="K/9")return ratio("SO","IPouts",27,2);if(k==="BB/9")return ratio("BB","IPouts",27,2);if(k==="K/BB")return ratio("SO","BB",1,2);if(k==="IP")return Number.isSafeInteger(s.IPouts)&&s.IPouts>=0?Math.floor(s.IPouts/3)+"."+s.IPouts%3:null;return s[k]??null}
+function details(p,lang){const c=captions[lang], years=Object.keys(p.seasons).map(Number).sort((a,b)=>a-b);const m=curated[p.id]?.name===p.name?curated[p.id]:null;const date=p.birthDate||m?.birthDate||m?.birthYear||c[8];const f=[[c[1],date],[c[2],years[0]],[c[3],years.at(-1)],[c[4],years.length]].map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v??c[8])}</dd>`).join("");const link=(v,h,pre,label)=>{const u=safeLink(v,h,pre);return u?`<li><a href="${esc(u)}" rel="noopener noreferrer">${esc(label)}</a></li>`:""};let links="";if(m){links=link(m.bio,"baseballhall.org","/hall-of-famers/",c[5])+link(m.video,"www.mlb.com","/video/",c[6])+link(m.photo,"commons.wikimedia.org","/wiki/File:",`${c[7]} — ${m.author} · ${m.license}`)+link(m.licenseUrl,"creativecommons.org","/licenses/",m.license);}return `<section class="review-facts"><h2>${esc(c[0])}</h2><dl>${f}</dl><p>${esc(c[9])}</p>${links?`<ul>${links}</ul>`:`<p>${esc(c[10])}</p>`}</section>`}
 export {details,statValue,safeLink};
