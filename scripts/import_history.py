@@ -1,15 +1,22 @@
 """Import reviewed local Lahman CSV and Retrosheet regular-season game logs; never fetch at runtime."""
 import csv,json,hashlib,sys
+from datetime import date
 from pathlib import Path
 from collections import defaultdict
 def rows(p):
  with p.open(encoding='utf-8-sig',newline='') as f: yield from csv.DictReader(f)
 def write(p,d):
  p.write_text(json.dumps(d,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n',encoding='utf-8')
+def birth_date(p):
+ try:
+  return date(int(p['birthYear']),int(p['birthMonth']),int(p['birthDay'])).isoformat()
+ except (ValueError,TypeError,KeyError):
+  return None
+
 def build(lahman,retro,out):
  files=[lahman/x for x in ['People.csv','Batting.csv','Pitching.csv','readme2025.txt']]
  if 'Attribution-ShareAlike 3.0' not in files[-1].read_text(encoding='utf-8-sig',errors='replace'): raise ValueError('license not found')
- people={p['playerID']:dict(id=p['playerID'],name=(p['nameFirst']+' '+p['nameLast']).strip(),city=p['birthCity'],seasons={}) for p in rows(files[0]) if p['birthCountry'].strip() in ('D.R.','Dominican Republic')}
+ people={p['playerID']:dict(id=p['playerID'],name=(p['nameFirst']+' '+p['nameLast']).strip(),city=p['birthCity'],birthDate=birth_date(p),seasons={}) for p in rows(files[0]) if p['birthCountry'].strip() in ('D.R.','Dominican Republic')}
  for path,kind,fields in [(files[1],'batting',['G','AB','H','HR','RBI','BB','SO']),(files[2],'pitching',['G','W','L','IPouts','ER','SO','BB'])]:
   seen=set()
   for a in rows(path):
