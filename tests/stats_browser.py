@@ -14,7 +14,7 @@ try:
    for lang in ('es','en','de','fr','it'):
     page.goto('http://127.0.0.1:8766/'+lang+'/players/')
     search=page.locator('input[type=search]')
-    search.fill('Fernando Abad')
+    search.fill('  Abad   Fernando  ')
     page.locator('tbody button',has_text='Fernando Abad').click()
     assert page.locator('h2').inner_text()=='Fernando Abad'
     assert page.locator('table').count()==2
@@ -38,6 +38,14 @@ try:
     page.locator('thead th button').first.click()
     dates=page.locator('tbody time').evaluate_all('(nodes)=>nodes.map(n=>n.dateTime)')
     assert dates==sorted(dates,reverse=True)
+    headers=page.locator('thead th')
+    headers.nth(1).locator('button').click()
+    assert headers.nth(1).get_attribute('aria-sort')=='ascending'
+    assert headers.nth(0).get_attribute('aria-sort') is None
+    headers.nth(0).locator('button').click()
+    assert headers.nth(0).get_attribute('aria-sort')=='ascending'
+    dates=page.locator('tbody time').evaluate_all('(nodes)=>nodes.map(n=>n.dateTime)')
+    assert dates==sorted(dates)
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     print('Stats interactions OK',lang,width)
   browser.close()
