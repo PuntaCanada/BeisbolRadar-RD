@@ -256,3 +256,13 @@ Individual Commons description pages retrieved and reviewed:
 - Sosa crop revision 832637539, parent revision 971331875; Tatis Flickr review 2011-07-12; Salazar Flickr review 2018-02-19; Villanueva Flickr review 2015-05-10. No visual identity or image-byte test.
 - Direct official MLB links added: https://www.mlb.com/video/sosa-s-600th-homer-c20052387 ; https://www.mlb.com/video/fernando-tatis-hits-two-grand-slams-in-one-inning ; https://www.mlb.com/video/danny-salazar-called-strike-to-manny-machado ; https://www.mlb.com/video/villanueva-fools-werth-again-c967720583. Not verified embeds.
 - 20 simulated DOM photo checks passed across five languages. No real browser or deployment test executed. Remaining 16 Q–Z candidates not individually reviewed in this batch.
+
+
+## Batch — 253 mappings (2026-12-15)
+- taverwi01: [Willy Taveras.jpg](https://commons.wikimedia.org/wiki/File:Willy%20Taveras.jpg), Andrew Malone, by/2.0; individual Commons description/license and register name Willy Taveras checked.
+- santade01: [Dennis Santana 2024.png](https://commons.wikimedia.org/wiki/File:Dennis%20Santana%202024.png), Johnmaxmena2, by/4.0; individual Commons description/license and register name Dennis Santana checked.
+- santada01: [Danny Santana with the Texas Rangers in 2019 (Cropped).jpg](https://commons.wikimedia.org/wiki/File:Danny%20Santana%20with%20the%20Texas%20Rangers%20in%202019%20(Cropped).jpg), Ian D'Andrea (crop uploaded by Yyang Sr. GakupoKaito), by-sa/2.0; individual Commons description/license and register name Danny Santana checked.
+- vizcaar01: [Arodys Vizcaíno on July 27, 2015.jpg](https://commons.wikimedia.org/wiki/File:Arodys%20Vizca%C3%ADno%20on%20July%2027%2C%202015.jpg), Keith Allison (crop: UCinternational), by-sa/2.0; individual Commons description/license and register name Arodys Vizcaino checked.
+- Taveras revision 966608776, Flickr review 2020-09-05; Dennis Santana revision 1201033588, own work; Danny Santana crop revision 978043171, original file separately reviewed with Flickr confirmation 2021-03-31; Vizcaino revision 916542339, Flickr review 2015-07-30, Q2863440. No image-byte or visual verification.
+- Direct official MLB video pages: https://www.mlb.com/video/michael-busch-strikes-out-swinging-ougwod ; https://www.mlb.com/braves/video/vizcaino-earns-the-save. Not verified embeds. Danny Santana grand slam search returned other Santana players; not integrated. Jordany Valdespin filename discovered but individual file not opened. Remaining 12 Q–Z candidates not individually reviewed.
+- 20 simulated DOM photo checks passed across five languages. No real browser or deployment test executed.
