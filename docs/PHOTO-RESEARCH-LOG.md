@@ -337,3 +337,25 @@ Individual Commons description pages retrieved and reviewed:
 - rodriju01: https://www.mlb.com/video/julio-rodriguez-homers-20-on-a-fly-ball-to-right-center-field-cal-raleigh — 100th home run
 - Vladimir Guerrero Jr. official clips found, but no matching Dominican register entry in inspected register (father has separate ID); no assignment made. Jose Cuas crop file page inaccessible; not approved. New Commons MLB-specific category identified: https://commons.wikimedia.org/wiki/Category:Major_League_Baseball_players_from_the_Dominican_Republic. Full comparison pending. Photo count unchanged.
 - 190 simulated DOM gallery checks passed; no browser, live playback or deployment test executed.
+
+
+## MLB-specific category and gallery expansion (2026-12-15)
+- Commons category https://commons.wikimedia.org/wiki/Category:Major_League_Baseball_players_from_the_Dominican_Republic lists 188 subcategories. Initial A–F selected-name register comparison found 14 unmapped IDs: abreuwi01, alouje01, benitar01, britoeu01, caminju01, cedence01, clasejo01, cruzon01, cuasjo01, dejesan01, duncama01, espinsa01, ferrejo01, francwa01. Not exhaustive.
+- abreuwi01: https://commons.wikimedia.org/wiki/File:Winston%20Abreu%202010%202.jpg — Wknight94, by-sa/3.0
+- benitar01: https://commons.wikimedia.org/wiki/File:Benitez%20to%20Derrek%20Lee%20(246077363)%20(cropped).jpg — jimcchou (crop: 唐貴台湾棒球好開示), by/2.0
+- britoeu01: https://commons.wikimedia.org/wiki/File:Eude%20Brito%20(3857365879).jpg — mark6mauno, by/2.0
+- Winston Abreu own work, 2010 Tampa Bay Rays; Armando Benitez crop revision 1084464729, depicts matches, original page fetched; Eude Brito revision 1234397852, Flickr review 2021-03-29. Jesus Alou 1965 file withheld: US public domain only, explicit Germany warning. Remaining 10 selected candidates pending individual file review.
+- New official MLB video URLs:
+- ramirjo01: https://www.mlb.com/mets/video/jose-ramirez-homers-34-on-a-fly-ball-to-left-field-cwjbd9 — 250th home run
+- ramirjo01: https://www.mlb.com/video/250-home-runs-250-stolen-bases — 250 home runs and 250 stolen bases
+- marteke01: https://www.mlb.com/video/ketel-marte-hammers-452-foot-home-run — 452-foot home run
+- marteke01: https://www.mlb.com/video/ketel-marte-s-game-tying-home-run-22 — Game-tying home run
+- martest01: https://www.mlb.com/video/jacob-barnes-in-play-run-s-to-starling-marte — Walk-off single
+- martest01: https://www.mlb.com/video/starling-marte-on-walk-off-hit-mets-fans — Walk-off hit interview
+- encared01: https://www.mlb.com/yankees/video/recap-sea-9-laa-3-x1004 — Recap: 400th home run
+- ramirha01: https://www.mlb.com/video/ramirez-s-first-and-last-homers — First and last career homers
+- ramirha01: https://www.mlb.com/video/ramirez-s-mammoth-smash-c1852922183 — Home run over the Green Monster
+- cuetojo01: https://www.mlb.com/video/cueto-finishes-complete-game-c1168558183 — Complete game
+- jimenub01: https://www.mlb.com/rockies/video/jimenez-s-no-hitter-c7513757 — Rockies’ first no-hitter
+- Vladimir Guerrero Jr. eligibility review: MLB ID 665489, born 1999-03-16 Montreal, raised Dominican Republic, named to DR 2026 WBC roster. Sources https://www.mlb.com/player/vladimir-guerrero-jr-665489 ; https://www.mlb.com/amp/news/vladimir-guerrero-jr-debut-faq.html ; https://www.mlb.com/bluejays/news/fernando-tatis-jr-joins-dominican-republic-world-baseball-classic-roster . Proposed separate heritage cohort with explicit birthplace and evidence; no change to birthplace cohort or stats, no player imported. Technical import validation pending.
+- 225 simulated gallery and 15 simulated photo checks passed across five languages. No real browser, live playback, image bytes or deployment verification.
