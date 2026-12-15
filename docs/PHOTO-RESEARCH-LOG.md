@@ -491,3 +491,19 @@ Individual Commons description pages retrieved and reviewed:
 - mauriro01: https://www.mlb.com/video/ronny-mauricio-s-go-ahead-home-run — Go-ahead homer for Licey; official MLB indexed result.
 - mauriro01: https://www.mlb.com/video/ronny-mauricio-is-safe-at-first-after-a-review — Safe at first after review; official MLB indexed result.
 - Existing Mauricio links retained, duplicates excluded. Five language title slots checked for all five new clips; register identity checked. No browser, image loading, playback or deployment verified. Mauricio photo exact filename unresolved; not added.
+
+
+## Individual media review (2026-12-15)
+- sanchcr01: https://commons.wikimedia.org/wiki/File:Cristopher_Sanchez_9_13_2023.jpg — Ryannwiki, CC BY-SA 4.0; revision 1224579523; own work, caption and register identity checked.
+- sierrma01: https://commons.wikimedia.org/wiki/File:Magneuris_Sierra_(43829179235)_(cropped).jpg — Ian D'Andrea, crop by 唐貴台湾棒球好開示, CC BY-SA 2.0; revision 1207420910; description and structured depicts agree with register. Original file description also retrieved.
+- sanchcr01: https://www.mlb.com/video/jorge-mateo-strikes-out-swinging-lhtip2 — Tenth strikeout of the day; official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/cristopher-sanchez-s-six-strikeouts-x9452 — 6 strikeouts vs. Nationals (06.08.2026); official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/cristopher-sanchez-records-six-strikeouts-vs-marlins — 6 strikeouts vs. Marlins (17.08.2026); official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/cristopher-sanchez-s-seven-strikeouts-x5061 — 7 strikeouts vs. Cardinals (23.08.2026); official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/cristopher-sanchez-k-s-six-against-mets — 6 strikeouts vs. Mets (20.09.2026); official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/cristopher-sanchez-s-four-strikeouts — 4 strikeouts vs. Tigers (20.03.2026); official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/cristopher-sanchez-s-six-strikeouts-vs-yankees — 6 strikeouts vs. Yankees (26.07.2026); official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/cristopher-sanchez-s-seven-strikeouts-x8773 — 7 strikeouts vs. Nationals (01.04.2026); official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/video/zach-neto-strikes-out-swinging-n0jrp1 — 200th strikeout of the season; official MLB search result with clip description.
+- sanchcr01: https://www.mlb.com/phillies/video/cristopher-sanchez-s-10-strikeouts — Ten strikeouts vs. Rays; official MLB search result with clip description.
+- 50 localized title slots validated; no browser, image bytes, playback or deployment verified. Wilson Valdez and Randy Vásquez individual file pages inaccessible; not added. No historical data changed.
