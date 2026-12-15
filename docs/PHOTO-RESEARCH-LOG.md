@@ -316,3 +316,24 @@ Individual Commons description pages retrieved and reviewed:
 - cruzne02: https://www.mlb.com/video/nelson-cruz-s-first-career-hr — First career home run
 - cruzne02: https://www.mlb.com/video/nelson-cruz-s-453-foot-home-run — 453-foot home run
 - 155 simulated DOM gallery checks passed. No real browser or live playback test. Photo count unchanged; Elvis Alvarado crop https://commons.wikimedia.org/wiki/File:Elvis_Alvarado_(53120396506)_(cropped).jpg lists CC BY 2.0 but EXIF specifies BY-NC-SA; withheld pending original license clarification. Alberto Rosario and Jose Leclerc category requests failed. No new photo approval.
+
+
+## Official video expansion (2026-12-15)
+- Added 15 individually indexed official MLB pages with five localized titles each:
+- bautijo02: https://www.mlb.com/video/jose-bautista-bat-flip — 2015 ALDS bat flip
+- bautijo02: https://www.mlb.com/video/statcast-bautista-s-bat-flip-c523575883 — Statcast analysis of the bat flip
+- bautijo02: https://www.mlb.com/video/bautista-on-career-retirement — Career retrospective
+- tejadmi01: https://www.mlb.com/video/tejada-s-two-homers-in-win-c2518837483 — Two homers including a walk-off
+- tejadmi01: https://www.mlb.com/video/tejada-s-300th-home-run-c12348293 — 300th home run
+- tejadmi01: https://www.mlb.com/video/2004-home-run-derby — 2004 Home Run Derby victory
+- tejadmi01: https://www.mlb.com/video/tejada-hits-a-slam-for-the-cycle-c1874392183 — Cycle with a grand slam
+- soriaal01: https://www.mlb.com/video/must-c-classic-c30097599 — 400th home run
+- soriaal01: https://www.mlb.com/video/alfonso-soriano-joins-40-40-club — Joining the 40/40 club
+- maricju01: https://www.mlb.com/video/hof-bio-juan-marichal-c3979059 — Hall of Fame biography
+- deverra01: https://www.mlb.com/video/rafael-devers-hits-two-home-runs — Two homers against Atlanta
+- deverra01: https://www.mlb.com/video/field-view-rafael-devers-solo-home-run-x9427 — Solo homer from field view
+- alcansa01: https://www.mlb.com/video/sandy-alcantara-s-complete-game — 2022 complete game
+- alcansa01: https://www.mlb.com/video/alcantara-s-10-k-complete-game — Complete game with ten strikeouts
+- rodriju01: https://www.mlb.com/video/julio-rodriguez-homers-20-on-a-fly-ball-to-right-center-field-cal-raleigh — 100th home run
+- Vladimir Guerrero Jr. official clips found, but no matching Dominican register entry in inspected register (father has separate ID); no assignment made. Jose Cuas crop file page inaccessible; not approved. New Commons MLB-specific category identified: https://commons.wikimedia.org/wiki/Category:Major_League_Baseball_players_from_the_Dominican_Republic. Full comparison pending. Photo count unchanged.
+- 190 simulated DOM gallery checks passed; no browser, live playback or deployment test executed.
