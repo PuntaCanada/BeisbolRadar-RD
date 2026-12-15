@@ -222,3 +222,15 @@ Individual Commons description pages retrieved and reviewed:
 - Flickr license reviews: Felipe Paulino 2012-05-27, Ronny Paulino 2009-07-03, Mota 2008-12-21, Marte 2021-04-16; Munoz own work CC BY-SA 4.0.
 - Direct official MLB link: https://www.mlb.com/video/munoz-s-solo-long-ball-c2132704483. Not verified embed.
 - 25 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Remaining eleven I–P candidates not individually reviewed in this batch.
+
+
+## Batch — 240 mappings (2026-12-15)
+- norbejo01: [Jordan Norberto on July 27, 2012.jpg](https://commons.wikimedia.org/wiki/File:Jordan%20Norberto%20on%20July%2027%2C%202012.jpg), Keith Allison (crop: UCinternational), by-sa/2.0; individual Commons description/license and register name checked.
+- ortizra01: [Ramón Ortiz on April 17, 2013.jpg](https://commons.wikimedia.org/wiki/File:Ram%C3%B3n%20Ortiz%20on%20April%2017%2C%202013.jpg), james_in_to (crop: UCinternational), by/2.0; individual Commons description/license and register name checked.
+- mesame01: [Melky Mesa 2012.jpg](https://commons.wikimedia.org/wiki/File:Melky%20Mesa%202012.jpg), Jared Weiner Photography, by/2.0; individual Commons description/license and register name checked.
+- martimi02: [Michael Martínez Game 7 of 2016 World Series.jpg](https://commons.wikimedia.org/wiki/File:Michael%20Mart%C3%ADnez%20Game%207%20of%202016%20World%20Series.jpg), Arturo Pardavila III (crop: Beisbol), by/2.0; individual Commons description/license and register name checked.
+- martife02: [Fernando Martínez on June 17, 2009.jpg](https://commons.wikimedia.org/wiki/File:Fernando%20Mart%C3%ADnez%20on%20June%2017%2C%202009.jpg), Keith Allison (crop: UCinternational), by-sa/2.0; individual Commons description/license and register name checked.
+- mejiaje01: [Jenrry Mejía (51006220528) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Jenrry%20Mej%C3%ADa%20(51006220528)%20(cropped).jpg), Jeffrey Hayes (crop: 唐貴台湾棒球好開示), by/2.0; individual Commons description/license and register name checked.
+- Flickr license reviews: Norberto 2012-07-31; Ortiz 2013-04-19; Mesa 2012-10-22; Michael Martinez 2016-11-03; Fernando Martinez 2009-07-06; Mejia original 2022-10-01 (crop separately checked).
+- Direct official MLB link: https://www.mlb.com/video/martinez-s-leaping-catch-c730401483 (2016-05-23). Not verified embed. Other video searches returned unrelated players or no suitable clip; no additions inferred.
+- 30 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Remaining five I–P candidates Labourt, Javier, Madrigal, Victor Marte, Marcos Mateo: indexed searches returned categories or no individual verified file; category review pending.
