@@ -442,3 +442,14 @@ Individual Commons description pages retrieved and reviewed:
 - martian02: https://www.mlb.com/video/angel-martinez-hits-home-run-after-11-pitch-at-bat — Home run after an 11-pitch at-bat; official MLB indexed result.
 - martian02: https://www.mlb.com/video/field-view-angel-martinez-two-run-home-run — Two-run homer from field view; official MLB indexed result.
 - 265 simulated gallery and 25 simulated photo checks passed; syntax parsed. No real browser, image bytes, live playback or deployment verified. Heritage and historical data untouched.
+
+
+## Individual media review (2026-12-15)
+- penawi01: https://commons.wikimedia.org/wiki/File:Wily%20Modesto%20Pe%C3%B1a.jpg — Gaffky (extracted image), by-sa/3.0; individual Commons description and license inspected; register name matched.
+- tapiara01: https://commons.wikimedia.org/wiki/File:Tapia%207.10.21.jpg — Ryan Casey Aguinaldo, by-sa/4.0; individual Commons description and license inspected; register name matched.
+- ventuyo01: https://commons.wikimedia.org/wiki/File:Yordano%20Ventura%20(9080581867).jpg — Minda Haas Kuhlmann, by/2.0; individual Commons description and license inspected; register name matched.
+- Peña revision 1268993958 identifies extracted image and copyright holder Gaffky; original not independently opened. Tapia revision 950217485 own work. Ventura Flickr review 2017-01-22. No image bytes downloaded.
+- ventuyo01: https://www.mlb.com/video/ventura-goes-the-distance-c1175855883 — First complete game; official MLB indexed result.
+- ventuyo01: https://www.mlb.com/video/ventura-ends-the-game-with-a-k-c1175840883 — Game-ending strikeout; official MLB indexed result.
+- ventuyo01: https://www.mlb.com/video/remembering-yordano-ventura-c1220832583 — Remembering his career; official MLB indexed result.
+- 270 simulated gallery and 15 simulated photo checks passed; syntax parsed. No browser, playback or deployment verified. Other requested candidates pending. Heritage and historical data untouched.
