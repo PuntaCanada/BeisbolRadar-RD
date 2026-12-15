@@ -11,7 +11,7 @@
         "city": "Montreal",
         "country": "CA"
       },
-      "status": "review-candidate",
+      "status": "published-separate-summary",
       "milestones": [
         {
           "date": "2019-04-26",
@@ -28,12 +28,24 @@
       ],
       "sources": [
         "https://www.mlb.com/stories/vladimir-guerrero-jr-career-timeline",
-        "https://www.mlb.com/news/vladimir-guerrero-jr-s-first-career-home-run"
+        "https://www.mlb.com/news/vladimir-guerrero-jr-s-first-career-home-run",
+        "https://www.mlb.com/player/vladimir-guerrero-jr-665489"
       ],
       "videos": [
         "https://www.mlb.com/video/vlad-jr-s-1st-pair-of-home-runs",
         "https://www.mlb.com/video/field-view-vladimir-guerrero-jr-s-first-hr-of-2026"
-      ]
+      ],
+      "careerSnapshot": {
+        "asOf": "2026-12-15",
+        "scope": "MLB regular season career",
+        "HR": 192,
+        "H": 1218,
+        "RBI": 648,
+        "AVG": 0.285,
+        "OPS": 0.839,
+        "SB": 33,
+        "source": "https://www.mlb.com/player/vladimir-guerrero-jr-665489"
+      }
     }
   ]
 }

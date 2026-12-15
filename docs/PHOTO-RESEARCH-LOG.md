@@ -372,3 +372,9 @@ Individual Commons description pages retrieved and reviewed:
 - cruzon01: https://www.mlb.com/video/oneil-cruz-hits-a-442-foot-home-run — official indexed video page.
 - Created separate review/heritage-candidates.json with sourced Guerrero Jr. career milestones and explicit exclusion from birthplace totals. No public import or full season totals. Existing statistics files untouched.
 - 235 simulated gallery and 15 simulated photo checks passed across five languages. No real browser, media playback, deployment or full G–Z comparison. Other A–F candidates not individually reviewed in this batch.
+
+
+## Separate heritage summary and photo (2026-12-15)
+- francwa01: https://commons.wikimedia.org/wiki/File:Wander_Franco.jpg — Bryan Green, crop Editorofthewiki, CC BY-SA 2.0, previously reviewed Flickr license 2020-05-19. Integrated per prior approved source, not re-fetched this batch.
+- Public heritage section appended only to players list view, five localized versions, Guerrero Jr. separate MLB career snapshot as accessed 2026-12-15. No mutation to d.players, historical data or season filters. Two prior candidate video URLs retained; source https://www.mlb.com/player/vladimir-guerrero-jr-665489. No full season-level import. Snapshot not refreshed this batch.
+- Both JS files parsed successfully; 5 simulated heritage rendering and 5 simulated photo checks passed. No actual browser, image retrieval, video playback or deployment verified. No additional independently verified media added this batch.
