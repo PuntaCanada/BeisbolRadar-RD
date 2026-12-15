@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import {details,statValue} from './player-details.mjs';
 import {hero,biography,reviewCSS} from './profile-presentation.mjs';
+import {applyReviewed} from './wikidata-review.mjs';
 import path from 'node:path';
 import os from 'node:os';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -85,7 +86,9 @@ export {generate,profile,validatePlayers};
 function countFiles(dir){return fs.readdirSync(dir,{withFileTypes:true}).reduce((n,e)=>n+(e.isDirectory()?countFiles(path.join(dir,e.name)):1),0)}
 if(process.argv[1]&&pathToFileURL(path.resolve(process.argv[1])).href===import.meta.url){
  const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../public');
- const players=JSON.parse(fs.readFileSync(path.join(root,'data/players.json'),'utf8')).players;
+ let players=JSON.parse(fs.readFileSync(path.join(root,'data/players.json'),'utf8')).players;
+ const args=process.argv.slice(2);
+ if(args.length){if(args.length!==3||args[0]!=='--wikidata-review')throw Error('Usage: --wikidata-review report.json approvals.json');players=applyReviewed(players,JSON.parse(fs.readFileSync(args[1],'utf8')),JSON.parse(fs.readFileSync(args[2],'utf8')));}
  const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
  const templates=Object.fromEntries(languages.map(l=>[l+'/players/index.html',fs.readFileSync(path.join(root,l,'players/index.html'),'utf8')]));
  const overlay=generate(players,sitemap,templates,countFiles(root));

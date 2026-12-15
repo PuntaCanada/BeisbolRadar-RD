@@ -16,7 +16,7 @@ def birth_date(p):
 def build(lahman,retro,out):
  files=[lahman/x for x in ['People.csv','Batting.csv','Pitching.csv','readme2025.txt']]
  if 'Attribution-ShareAlike 3.0' not in files[-1].read_text(encoding='utf-8-sig',errors='replace'): raise ValueError('license not found')
- people={p['playerID']:dict(id=p['playerID'],name=(p['nameFirst']+' '+p['nameLast']).strip(),city=p['birthCity'],birthDate=birth_date(p),seasons={}) for p in rows(files[0]) if p['birthCountry'].strip() in ('D.R.','Dominican Republic')}
+ people={p['playerID']:dict(id=p['playerID'],name=(p['nameFirst']+' '+p['nameLast']).strip(),city=p['birthCity'],birthDate=birth_date(p),bbrefID=p.get('bbrefID','').strip() or None,retroID=p.get('retroID','').strip() or None,seasons={}) for p in rows(files[0]) if p['birthCountry'].strip() in ('D.R.','Dominican Republic')}
  for path,kind,fields in [(files[1],'batting',['G','AB','H','HR','RBI','BB','SO']),(files[2],'pitching',['G','W','L','IPouts','ER','SO','BB'])]:
   seen=set()
   for a in rows(path):

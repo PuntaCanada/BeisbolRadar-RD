@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {plan,collect,commonsPlan,photoCandidates} from './wikidata-review.mjs';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const [mode,input,...rest]=process.argv.slice(2);
+let result;
+if(mode==='plan'&&rest.length===0)result=plan(read(input).players);
+else if(mode==='collect')result=collect(read(input).players,rest.map(read));
+else if(mode==='commons-plan'&&rest.length===0)result=commonsPlan(read(input));
+else if(mode==='commons-collect')result=photoCandidates(read(input),rest.map(read));
+else throw Error('Usage: node scripts/wikidata-review-cli.mjs plan players.json | collect players.json batch1.json ... | commons-plan report.json | commons-collect report.json batch1.json ...');
+process.stdout.write(JSON.stringify(result,null,2)+'\n');
