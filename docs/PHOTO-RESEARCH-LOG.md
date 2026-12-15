@@ -134,3 +134,9 @@ Individual Commons description pages retrieved and reviewed:
 - Direct description-page requests failed for Ruddylugo.jpg; Román Méndez on March 13, 2012.jpg; MG 6628 Abel De Los Santos.jpg; Napoleon Calzado (3838226671) (cropped).jpg; Sandy Martínez.jpg. All were listed in Commons Dominican baseball category; no approval inferred. Both Calzado versions now recorded as inaccessible through direct retrieval; do not repeat identical route.
 - Luis Marte has two register IDs (1986 and 1993); indexed file searches yielded no verified individual file. Juan Nicasio already mapped. Luis Lebron, Luis Munoz and Kelvin De La Cruz had no matching exact name in register extraction; aliases not checked.
 - 10 simulated DOM checks passed; image bytes, visual verification and production deployment not tested. Integration commit 41b27221c5b22360271836dff2366351147c1826.
+
+## Batch — 201 mappings (2026-12-15)
+- valdelu01: [Jairo Asencio on July 13, 2013 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Jairo_Asencio_on_July_13,_2013_(cropped).jpg), Keith Allison, crop UCinternational, CC BY-SA 2.0, revision 1180202513. Category Q3160591 matches register and original file Wikidata usage. Original revision 882772031 confirms Flickr review by Leoboudv on 2013-07-26. Both pages retrieved through Category:Jairo Asencio links.
+- Direct file requests inaccessible: Randor Bierd 2008.jpg; José Valdez on July 31, 2015.jpg; Jose Valdez (97425771) (cropped).jpg. Two José Valdez register identities (1983 and 1990); no assignment made. Avoid repeating identical direct requests; use team category links.
+- Eight already mapped players skipped. Samuel Deduno exact name not returned in initial register extraction; resolve alias before assignment.
+- Five simulated DOM tests passed; actual image bytes, visual identity and live deployment not tested. Integration commit 77911fea259a4d49cf9dbd496103f0621830c82d.
