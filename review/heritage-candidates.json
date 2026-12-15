@@ -11,7 +11,7 @@
         "city": "Montreal",
         "country": "CA"
       },
-      "status": "published-separate-summary",
+      "status": "published-separate-profile",
       "milestones": [
         {
           "date": "2019-04-26",
@@ -33,7 +33,10 @@
       ],
       "videos": [
         "https://www.mlb.com/video/vlad-jr-s-1st-pair-of-home-runs",
-        "https://www.mlb.com/video/field-view-vladimir-guerrero-jr-s-first-hr-of-2026"
+        "https://www.mlb.com/video/field-view-vladimir-guerrero-jr-s-first-hr-of-2026",
+        "https://www.mlb.com/video/vlad-guerrero-jr-wins-2023-derby",
+        "https://www.mlb.com/video/vlad-jr-s-longest-derby-homers",
+        "https://www.mlb.com/video/guerreros-are-derby-champs"
       ],
       "careerSnapshot": {
         "asOf": "2026-12-15",
@@ -45,6 +48,115 @@
         "OPS": 0.839,
         "SB": 33,
         "source": "https://www.mlb.com/player/vladimir-guerrero-jr-665489"
+      },
+      "seasons": [
+        [
+          2019,
+          123,
+          464,
+          126,
+          15,
+          69,
+          0,
+          0.272,
+          0.772
+        ],
+        [
+          2020,
+          60,
+          221,
+          58,
+          9,
+          33,
+          1,
+          0.262,
+          0.791
+        ],
+        [
+          2021,
+          161,
+          604,
+          188,
+          48,
+          111,
+          4,
+          0.311,
+          1.002
+        ],
+        [
+          2022,
+          160,
+          638,
+          175,
+          32,
+          97,
+          8,
+          0.274,
+          0.819
+        ],
+        [
+          2023,
+          156,
+          602,
+          159,
+          26,
+          94,
+          5,
+          0.264,
+          0.789
+        ],
+        [
+          2024,
+          159,
+          616,
+          199,
+          30,
+          103,
+          2,
+          0.323,
+          0.94
+        ],
+        [
+          2025,
+          156,
+          589,
+          172,
+          23,
+          84,
+          6,
+          0.292,
+          0.848
+        ],
+        [
+          2026,
+          144,
+          542,
+          141,
+          9,
+          57,
+          7,
+          0.26,
+          0.688
+        ]
+      ],
+      "seasonColumns": [
+        "year",
+        "G",
+        "AB",
+        "H",
+        "HR",
+        "RBI",
+        "SB",
+        "AVG",
+        "OPS"
+      ],
+      "seasonSource": "https://baseballsavant.mlb.com/savant-player/vladimir-guerrero-jr-665489",
+      "photo": {
+        "file": "Vladimir guerrero jr.jpg",
+        "author": "Hexagonsunshine",
+        "license": "CC0 1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vladimir_guerrero_jr.jpg",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     }
   ]

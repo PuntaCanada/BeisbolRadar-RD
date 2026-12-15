@@ -378,3 +378,9 @@ Individual Commons description pages retrieved and reviewed:
 - francwa01: https://commons.wikimedia.org/wiki/File:Wander_Franco.jpg — Bryan Green, crop Editorofthewiki, CC BY-SA 2.0, previously reviewed Flickr license 2020-05-19. Integrated per prior approved source, not re-fetched this batch.
 - Public heritage section appended only to players list view, five localized versions, Guerrero Jr. separate MLB career snapshot as accessed 2026-12-15. No mutation to d.players, historical data or season filters. Two prior candidate video URLs retained; source https://www.mlb.com/player/vladimir-guerrero-jr-665489. No full season-level import. Snapshot not refreshed this batch.
 - Both JS files parsed successfully; 5 simulated heritage rendering and 5 simulated photo checks passed. No actual browser, image retrieval, video playback or deployment verified. No additional independently verified media added this batch.
+
+
+## Guerrero Jr. separate detail profile (2026-12-15)
+- Eight season rows 2019–2026 from https://baseballsavant.mlb.com/savant-player/vladimir-guerrero-jr-665489 (standard batting table); six counting totals reconciled to career snapshot (G, AB, H, HR, RBI, SB). Historical birthplace data unchanged.
+- CC0 own-work photo https://commons.wikimedia.org/wiki/File:Vladimir_guerrero_jr.jpg by Hexagonsunshine, individual description, creator and depicted identity checked. Photo is separate from regular visibleMedia map.
+- Three verified MLB Derby video pages: https://www.mlb.com/video/vlad-guerrero-jr-wins-2023-derby ; https://www.mlb.com/video/vlad-jr-s-longest-derby-homers ; https://www.mlb.com/video/guerreros-are-derby-champs. Existing two heritage links retained. Detail route ?heritage=665489, localized navigation and language links. 10 simulated DOM checks, syntax check, six sum checks passed. No actual browser, media playback, deployment or new regular Commons category comparison performed.
