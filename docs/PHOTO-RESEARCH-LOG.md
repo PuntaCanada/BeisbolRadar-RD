@@ -266,3 +266,14 @@ Individual Commons description pages retrieved and reviewed:
 - Taveras revision 966608776, Flickr review 2020-09-05; Dennis Santana revision 1201033588, own work; Danny Santana crop revision 978043171, original file separately reviewed with Flickr confirmation 2021-03-31; Vizcaino revision 916542339, Flickr review 2015-07-30, Q2863440. No image-byte or visual verification.
 - Direct official MLB video pages: https://www.mlb.com/video/michael-busch-strikes-out-swinging-ougwod ; https://www.mlb.com/braves/video/vizcaino-earns-the-save. Not verified embeds. Danny Santana grand slam search returned other Santana players; not integrated. Jordany Valdespin filename discovered but individual file not opened. Remaining 12 Q–Z candidates not individually reviewed.
 - 20 simulated DOM photo checks passed across five languages. No real browser or deployment test executed.
+
+
+## Batch — 258 mappings (2026-12-15)
+- sierrmo01: [Moisés Sierra on May 17, 2014.jpg](https://commons.wikimedia.org/wiki/File:Mois%C3%A9s%20Sierra%20on%20May%2017%2C%202014.jpg), Jill Carlson (crop: UCinternational), by/2.0; individual Commons description/license and register name Moises Sierra checked.
+- valdejo02: [Jordany Valdespin on July 25, 2012.jpg](https://commons.wikimedia.org/wiki/File:Jordany%20Valdespin%20on%20July%2025%2C%202012.jpg), slgckgc (crop: UCinternational), by/2.0; individual Commons description/license and register name Jordany Valdespin checked.
+- troncra01: [Ramon Troncoso in the set position in August 2008.jpg](https://commons.wikimedia.org/wiki/File:Ramon%20Troncoso%20in%20the%20set%20position%20in%20August%202008.jpg), shgmom56, by-sa/2.0; individual Commons description/license and register name Ramon Troncoso checked.
+- tavarju01: [Julian Tavarez (51004151183) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Julian%20Tavarez%20(51004151183)%20(cropped).jpg), Jeffrey Hayes (crop: 唐貴台湾棒球好開示), by/2.0; individual Commons description/license and register name Julian Tavarez checked.
+- vargacl01: [Claudio Vargas on August 16, 2009.jpg](https://commons.wikimedia.org/wiki/File:Claudio%20Vargas%20on%20August%2016%2C%202009.jpg), Steve Paluch (crop: UCinternational), by/2.0; individual Commons description/license and register name Claudio Vargas checked.
+- Flickr license reviews: Sierra 2015-06-02; Valdespin 2012-07-26; Troncoso 2008-08-12; Tavarez original 2022-09-07 (crop checked separately); Vargas 2009-08-18. Tavarez alternative uncategorized CC0 file not selected; Vargas individual page retrieved via team category after direct request failed.
+- Direct official MLB interview: https://www.mlb.com/video/valdespin-recuerda-hazana (2020-02-04). Not verified embed.
+- 25 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Seven remaining Q–Z candidates not individually reviewed in this batch.
