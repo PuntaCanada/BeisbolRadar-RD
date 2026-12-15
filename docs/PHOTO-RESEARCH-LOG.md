@@ -44,3 +44,14 @@ Individual Commons description pages retrieved and reviewed:
 - Arismendy Alcantara and Antonio Alfonseca already had mappings; no changes made.
 - Raul Alcantara, Victor Alcantara, Jose Arredondo and Orlando Calixte: targeted indexed Commons file searches did not yield an individually reviewed file in this batch. Orlando Calixte category mentions found; navigate category directly next time rather than repeating identical search.
 - 25 simulated DOM tests passed; actual binary retrieval, visual verification and production deployment not tested. Integration commit 6432b4a7a6e1f2469bc4f6c24b738a7edfce2176 (commit message says seven, actual new mappings five).
+
+## Batch — 170 mappings (2026-12-15)
+
+- carrejo01: [Joel Carreno.jpg](https://commons.wikimedia.org/wiki/File:Joel_Carreno.jpg), Keith Allison, CC BY-SA 2.0; individual file metadata retrieved, Flickr review confirmed, Toronto Blue Jays and 1987 birth category consistent with register.
+- constjo01: [Jose Constanza Braves at Rangers Sept 2014.jpg](https://commons.wikimedia.org/wiki/File:Jose_Constanza_Braves_at_Rangers_Sept_2014.jpg), EricEnfermero, CC BY-SA 4.0; revision 1201852500, Q3186253 file usage matches register.
+- cordeji01: [Jimmy Cordero interview (cropped).png](https://commons.wikimedia.org/wiki/File:Jimmy_Cordero_interview_(cropped).png), YES Network, video still cropped by Denniscabrams, CC BY 3.0; revision 1262875086, YouTube license review 2024-12-29, Q29976805 file usage matches register.
+- Maikel Cleto: individual page File:Maikel Cleto (9488411117) (cropped).jpg inaccessible via web reader; parent category lists file. Try original uncropped file or linked category entry on later pass.
+- Simon Castro: File:Simon Castro Nashville 2017 no-hitter.jpg inaccessible via web reader; listed in Nashville Sounds category. Not approved.
+- Alberto Arias: indexed file search returned unrelated Ecuadorian politician Alberto Arias Ramírez; rejected. Try baseball team categories or Wikidata Q2831856.
+- Angel Castro, Fabio Castro, Daniel Corcino, Francisco Cruceta, Esmailin Caridad, Enerio Del Rosario: register checked, individual source research still pending; no claim of failed search or image absence.
+- 15 simulated DOM rendering checks passed; no actual binary or production browser test. Integration commit 216361b35541ac3b2f273237eed412eaf603f1a0.
