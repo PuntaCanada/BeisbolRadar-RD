@@ -617,3 +617,12 @@ Source: original 532-record media-candidates.json, no additional upstream reques
 - rodrije01: https://commons.wikimedia.org/wiki/File:Jefry%20Rodriguez%20(49814506768)%20(cropped).jpg — David B. King; CC by/2.0; Commons page ID 89546547; exported ID and birth match and subject-specific description.
 - sanchhu01: https://commons.wikimedia.org/wiki/File:Humberto%20Sanchez%20(6218587752)%20(cropped).jpg — Roger DeWitt on Flickr; CC by/2.0; Commons page ID 72023461; exported ID and birth match and subject-specific description.
 - 165 mocked-DOM rendering assertions across five languages passed; no browser, live image load or deployment verification. Remaining rejected photos grouped by exported license: 63 Public domain, 6 CC0, 2 CC BY-SA 4.0, 1 CC BY 2.0. No automatic approval; exact public-domain basis and attribution require separate review. Shared Fabio Castro/Francisco Rosario image caption identifies left/right, but not suitable for unlabelled individual portraits; deferred.
+
+
+## CC0 export review (2026-12-15)
+Four records from the uploaded media-candidates.json reviewed: matching register MLB ID, Wikidata ID and birth date; Commons description identifies subject, license CC0 with /deed.en URL, empty restrictions. Filename recovered from percent-encoded source URL, original/crop credit preserved where supplied. Metadata review only, no independent image visual inspection or current file page verification.
+- garcilu03: https://commons.wikimedia.org/wiki/File:Luis%20Garc%C3%ADa%20(pitcher%2C%20born%201987)%20stands%20on%20the%20mound%2C%20Oct%2007%202022%20(cropped).jpg — D. Benjamin Miller; CC0 1.0; Commons page 126029946.
+- martica04: https://commons.wikimedia.org/wiki/File:Carlos%20Mart%C3%ADnez%20(pitcher%2C%20born%201991)%20Sept%2018%202018.jpg — Thomson200; CC0 1.0; Commons page 72879905.
+- ortizjo02: https://commons.wikimedia.org/wiki/File:Jos%C3%A9%20Ortiz%202011.jpg — Gaffky (original); UCinternational (crop); CC0 1.0; Commons page 14951620.
+- suerowa01: https://commons.wikimedia.org/wiki/File:Wander%20Suero%20during%20warmups%2C%20July%2013%2C%202018%20(cropped).jpg — D. Benjamin Miller; CC0 1.0; Commons page 70837199.
+- José Rijo deferred (no Wikidata MLB ID); Pedro Severino deferred (multi-person caption). 20 mocked-DOM render assertions passed for image, author, source and CC0 link. No browser/deployment test.
