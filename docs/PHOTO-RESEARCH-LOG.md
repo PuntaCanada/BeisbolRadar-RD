@@ -453,3 +453,18 @@ Individual Commons description pages retrieved and reviewed:
 - ventuyo01: https://www.mlb.com/video/ventura-ends-the-game-with-a-k-c1175840883 — Game-ending strikeout; official MLB indexed result.
 - ventuyo01: https://www.mlb.com/video/remembering-yordano-ventura-c1220832583 — Remembering his career; official MLB indexed result.
 - 270 simulated gallery and 15 simulated photo checks passed; syntax parsed. No browser, playback or deployment verified. Other requested candidates pending. Heritage and historical data untouched.
+
+
+## Individual media review (2026-12-15)
+- martian02: https://commons.wikimedia.org/wiki/File:%C3%81ngel%20Mart%C3%ADnez%202024.png — Johnmaxmena2, by/4.0; individual Commons file description and license inspected; matched register name.
+- reyesfr01: https://commons.wikimedia.org/wiki/File:Franmil%20Federico%20Reyes%20Fighters%2020240504.jpg — Orixbaseballclub, by-sa/4.0; individual Commons file description and license inspected; matched register name.
+- urenajo01: https://commons.wikimedia.org/wiki/File:Jos%C3%A9%20Ure%C3%B1a%20on%20April%208%2C%202016.jpg — Minda Haas Kuhlmann (crop: UCinternational), by/2.0; individual Commons file description and license inspected; matched register name.
+- marteyu01: https://commons.wikimedia.org/wiki/File:Yunior%20Marte%20Phillies%202024%20(cropped).png — Zach McHoul (cropped by photographer), by-sa/4.0; individual Commons file description and license inspected; matched register name.
+- Martinez revision 1165864242, own work and structured depicts; Reyes revision 1102585544, own work, Fighters 2024; Ureña Flickr review 2016-04-12 and crop credit; Yunior Marte revision 1102619547, own work cropped by uploader, original description page retrieved. Taveras 2026 PNG withheld: CC BY 4.0 page vs CC BY-SA 4.0 metadata and conflicting capture dates. Luis Perez search returned unrelated football quarterback; not approved. Francis Martes, Juan Minaya, Jose Siri categories discovered but individual file review pending; Timo Perez crop indexed but not opened. No image bytes downloaded.
+- taverle01: https://www.mlb.com/video/gavin-williams-in-play-run-s-to-leody-taveras — First homer as an Oriole; official MLB indexed result.
+- taverle01: https://www.mlb.com/video/leody-taveras-hammers-448-foot-home-run — 448-foot home run; official MLB indexed result.
+- taverle01: https://www.mlb.com/video/slow-motion-of-taveras-home-run — 2023 ALCS homer in slow motion; official MLB indexed result.
+- reyesfr01: https://www.mlb.com/video/franmil-reyes-457-foot-home-run — 457-foot home run; official MLB indexed result.
+- reyesfr01: https://www.mlb.com/video/franmil-reyes-walk-off-home-run — Three-run walk-off homer; official MLB indexed result.
+- reyesfr01: https://www.mlb.com/video/michael-wacha-foul-to-franmil-reyes-tgh5le — Birthday home run; official MLB indexed result.
+- 280 simulated gallery and 20 simulated photo checks passed; syntax parsed. No browser, playback or deployment verified. Heritage and historical data untouched. Other documented candidates pending.
