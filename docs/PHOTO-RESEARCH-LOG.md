@@ -468,3 +468,16 @@ Individual Commons description pages retrieved and reviewed:
 - reyesfr01: https://www.mlb.com/video/franmil-reyes-walk-off-home-run — Three-run walk-off homer; official MLB indexed result.
 - reyesfr01: https://www.mlb.com/video/michael-wacha-foul-to-franmil-reyes-tgh5le — Birthday home run; official MLB indexed result.
 - 280 simulated gallery and 20 simulated photo checks passed; syntax parsed. No browser, playback or deployment verified. Heritage and historical data untouched. Other documented candidates pending.
+
+
+## Individual media review (2026-12-15)
+- martefr01: https://commons.wikimedia.org/wiki/File:Francis%20Martes%20(51004944536)%20(cropped).jpg — Jeffrey Hayes (crop: 唐貴台湾棒球好開示), by/2.0; individual Commons file description and license inspected; matched register name.
+- sirijo01: https://commons.wikimedia.org/wiki/File:Jose%20Siri%20(53625632237)%20(cropped).jpg — Ken Lund (crop: 唐貴台湾棒球好開示), by-sa/2.0; individual Commons file description and license inspected; matched register name.
+- taverle01: https://commons.wikimedia.org/wiki/File:Leody%20Taveras%20Texas%20Rangers%20at%20Oakland%20Athletics%20-%20May%2012%2C%202023%20(52910340296)%20(cropped).jpg — Adam Moss (crop: 唐貴台湾棒球好開示), by-sa/2.0; individual Commons file description and license inspected; matched register name.
+- Martes crop structured depicts Francis Martes, original page retrieved; Siri crop caption and depicts agree, original not independently reviewed; Taveras alternate crop revision 1114131623, original revision 1078095602 Flickr review 2024-09-22 confirms CC BY-SA 2.0. Original group photo has incomplete depicts fields; crop filename and category identify Taveras. No visual or image-byte verification. Minaya crop page retrieved but license details not inspected; pending. Luis Perez search returned unrelated football player; Timo Perez no verified file. Other candidates pending.
+- sirijo01: https://www.mlb.com/video/gunnar-henderson-flies-out-sharply-to-center-fielder-jose-siri — Home run robbery; official MLB indexed result.
+- sirijo01: https://www.mlb.com/video/jose-siri-makes-a-great-catch-walks-it-off-for-rays — Great catch and walk-off; official MLB indexed result.
+- sirijo01: https://www.mlb.com/video/jose-siri-s-incredible-catch — Incredible catch; official MLB indexed result.
+- sirijo01: https://www.mlb.com/video/jose-siri-hammers-106-0-mph-home-run — 106 mph home run; official MLB indexed result.
+- sirijo01: https://www.mlb.com/video/jose-siri-homers-1-on-a-fly-ball-to-left-field-c46df8 — First homer of 2026; official MLB indexed result.
+- 285 simulated gallery and 15 simulated photo checks passed; syntax parsed. No browser, playback or deployment verified. Heritage and historical data untouched.
