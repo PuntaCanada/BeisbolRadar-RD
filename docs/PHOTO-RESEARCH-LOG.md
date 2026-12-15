@@ -277,3 +277,15 @@ Individual Commons description pages retrieved and reviewed:
 - Flickr license reviews: Sierra 2015-06-02; Valdespin 2012-07-26; Troncoso 2008-08-12; Tavarez original 2022-09-07 (crop checked separately); Vargas 2009-08-18. Tavarez alternative uncategorized CC0 file not selected; Vargas individual page retrieved via team category after direct request failed.
 - Direct official MLB interview: https://www.mlb.com/video/valdespin-recuerda-hazana (2020-02-04). Not verified embed.
 - 25 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Seven remaining Q–Z candidates not individually reviewed in this batch.
+
+
+## Batch — 264 mappings (2026-12-15)
+- torresa01: [Salomón Torres.jpg](https://commons.wikimedia.org/wiki/File:Salom%C3%B3n%20Torres.jpg), Wknight94, by-sa/3.0; individual Commons description/license and register name Salomon Torres checked.
+- valdeph01: [Phillips Valdez (35427048213).jpg](https://commons.wikimedia.org/wiki/File:Phillips%20Valdez%20(35427048213).jpg), Jeffrey Hyde, by-sa/2.0; individual Commons description/license and register name Phillips Valdez checked.
+- santara01: [Raphysantana.jpg](https://commons.wikimedia.org/wiki/File:Raphysantana.jpg), Johnmaxmena2, zero/1.0; individual Commons description/license and register name Rafael Santana checked.
+- violape01: [Pedro Viola.jpg](https://commons.wikimedia.org/wiki/File:Pedro%20Viola.jpg), Chris J. Nelson (Chrisjnelson), by/3.0; individual Commons description/license and register name Pedro Viola checked.
+- yanes01: [Esteban Yan.jpg](https://commons.wikimedia.org/wiki/File:Esteban%20Yan.jpg), HappyHarvick2962 (crop and shadow adjustment: WikiPedant), by-sa/3.0; individual Commons description/license and register name Esteban Yan checked.
+- ynoara01: [Rafael Ynoa on July 4, 2014.jpg](https://commons.wikimedia.org/wiki/File:Rafael%20Ynoa%20on%20July%204%2C%202014.jpg), Minda Haas (crop: UCinternational), by/2.0; individual Commons description/license and register name Rafael Ynoa checked.
+- Torres revision 1177163580; Valdez revision 1152911831, Flickr review 2020-12-17; Santana revision 1278457352 own-work CC0; Viola author requests full name Chris J. Nelson, EXIF differs from caption date, no date asserted; Yan crop and tonal adjustments by WikiPedant; Ynoa Flickr review 2015-10-15. Alberto Rosario category request inaccessible, no approved file.
+- Direct official MLB video pages: https://www.mlb.com/video/phillips-valdez-s-impressive-play?t=mlb-pipeline ; https://www.mlb.com/video/yan-homers-in-first-mlb-at-bat-c281315083 ; https://www.mlb.com/cardinals/video/mets-turn-two-win-game-c2475670783. Not verified embeds. Additional Valdez Spanish clip https://www.mlb.com/es/video/phillips-valdez-poncha-a-tres-x6544 identified but current map supports one link per player.
+- 30 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Expanded category comparison not completed.
