@@ -55,3 +55,14 @@ Individual Commons description pages retrieved and reviewed:
 - Alberto Arias: indexed file search returned unrelated Ecuadorian politician Alberto Arias Ramírez; rejected. Try baseball team categories or Wikidata Q2831856.
 - Angel Castro, Fabio Castro, Daniel Corcino, Francisco Cruceta, Esmailin Caridad, Enerio Del Rosario: register checked, individual source research still pending; no claim of failed search or image absence.
 - 15 simulated DOM rendering checks passed; no actual binary or production browser test. Integration commit 216361b35541ac3b2f273237eed412eaf603f1a0.
+
+## Batch — 172 mappings (2026-12-15)
+
+- crucefr01: [Francisco Cruceta (Rimini) 2012 cropped.jpg](https://commons.wikimedia.org/wiki/File:Francisco_Cruceta_(Rimini)_2012_cropped.jpg), Biello di Biella (original and crop), CC BY-SA 3.0, revision 1259950784; file usage Q390113 matches register.
+- vasques01: [Esmerling Vásquez 2010.jpg](https://commons.wikimedia.org/wiki/File:Esmerling_V%C3%A1squez_2010.jpg), MrAnathema, CC BY-SA 2.0, revision 1209295493. Flickr review 2010-07-08 confirmed BY-SA rather than originally asserted BY. Named description, 1983 birth and Arizona team categories support identity.
+- Daniel Corcino: [Daniel Corcino 2016 (18).jpg](https://commons.wikimedia.org/wiki/File:Daniel_Corcino_2016_(18).jpg), revision 884714269, Th3TruthPhotos; Flickr review confirms CC BY 2.0 on 2018-08-12 but EXIF asserts all rights reserved and no reproduction without permission. Withheld conservatively pending clarification of license history, not a finding that the CC license is invalid.
+- Individual description page retrieval failed for Jandel Gustave on March 18, 2016.jpg; Mauricio Cabrera (16021036952).jpg; IMG 5905 Arnie Muñoz.jpg; IMG 7734 Bernie Castro.jpg; Humberto Sanchez (6218587752) (cropped).jpg; Jerry Gil August2010.jpg. Do not immediately repeat identical direct URLs; use category links or alternate versions later.
+- Kelvin Gutiérrez: category retrieval failed; group image discovered, no individual portrait approved.
+- Lorenzo Barceló: group photo Carlos Lozano de la Torre and Lorenzo Barcelo (26111270641).jpg discovered, individual crop not reviewed; license not established from retrieved group page excerpt.
+- Fabio Castro, Esmailin Caridad, Enerio Del Rosario: targeted indexed searches did not provide individually verified files; Angel Castro still pending. Jesus Colome already mapped, skipped.
+- Ten simulated DOM tests passed; actual image bytes, visual identity and live deployment not tested. Integration commit 61ffaa811773551d4a2a357daf6bd76bddb7e8cf.
