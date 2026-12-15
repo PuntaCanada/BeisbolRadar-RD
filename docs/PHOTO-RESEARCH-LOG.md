@@ -66,3 +66,12 @@ Individual Commons description pages retrieved and reviewed:
 - Lorenzo Barceló: group photo Carlos Lozano de la Torre and Lorenzo Barcelo (26111270641).jpg discovered, individual crop not reviewed; license not established from retrieved group page excerpt.
 - Fabio Castro, Esmailin Caridad, Enerio Del Rosario: targeted indexed searches did not provide individually verified files; Angel Castro still pending. Jesus Colome already mapped, skipped.
 - Ten simulated DOM tests passed; actual image bytes, visual identity and live deployment not tested. Integration commit 61ffaa811773551d4a2a357daf6bd76bddb7e8cf.
+
+## Batch — 175 mappings (2026-12-15)
+
+- medinad01: [Adonis Medina (52277460331).jpg](https://commons.wikimedia.org/wiki/File:Adonis_Medina_(52277460331).jpg), slgckgc, CC BY 2.0, revision 950891249, Flickr review 2022-08-13; description identifies New York Mets pitcher Adonis Medina.
+- dolsifr01: [Freddy Dolsi.jpg](https://commons.wikimedia.org/wiki/File:Freddy_Dolsi.jpg), leadfoot, CC BY 2.0, revision 1260524201, Flickr review 2008-11-09; file usage Q3087033 matches register.
+- burgoam01: [Ambiorix Burgos.jpg](https://commons.wikimedia.org/wiki/File:Ambiorix_Burgos.jpg), Wknight94, CC BY-SA 3.0 selected from available licenses, revision 1282193706; Q4741496 matches register. EXIF date differs from description; no photo date asserted in profile.
+- Direct individual-page retrieval failed for Gerson Bautista (cropped).jpg and Gerson Bautista.jpg; Alberto Cabrera on April 21, 2008.jpg; Anderson Garcia (98573321) (cropped).jpg and Anderson Garcia (98573321).jpg; Argenis Reyes.JPG; Hector Gomez (21331874152) (cropped).jpg; Henry Sosa on May 6, 2012.jpg. These filenames were discovered through indexed Commons categories. Do not retry identical direct URLs immediately; use category links or alternate independently reviewed files. No license approval inferred from category membership.
+- Al Reyes, Jackson Quezada and Jeudy Valdez: no exact matching name in the register extraction; not researched for integration. Do not infer exclusion from the entire player dataset without checking aliases and IDs.
+- Fifteen simulated DOM rendering checks passed; no actual image-byte or production-browser checks. Integration commit 223ddfbcf34ea5cb040ab85464b0ebc545e34beb.
