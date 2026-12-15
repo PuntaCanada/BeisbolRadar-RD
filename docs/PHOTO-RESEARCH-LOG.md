@@ -289,3 +289,19 @@ Individual Commons description pages retrieved and reviewed:
 - Torres revision 1177163580; Valdez revision 1152911831, Flickr review 2020-12-17; Santana revision 1278457352 own-work CC0; Viola author requests full name Chris J. Nelson, EXIF differs from caption date, no date asserted; Yan crop and tonal adjustments by WikiPedant; Ynoa Flickr review 2015-10-15. Alberto Rosario category request inaccessible, no approved file.
 - Direct official MLB video pages: https://www.mlb.com/video/phillips-valdez-s-impressive-play?t=mlb-pipeline ; https://www.mlb.com/video/yan-homers-in-first-mlb-at-bat-c281315083 ; https://www.mlb.com/cardinals/video/mets-turn-two-win-game-c2475670783. Not verified embeds. Additional Valdez Spanish clip https://www.mlb.com/es/video/phillips-valdez-poncha-a-tres-x6544 identified but current map supports one link per player.
 - 30 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Expanded category comparison not completed.
+
+
+## Multi-video gallery (2026-12-15)
+- Migrated all 26 direct links unchanged to arrays. Added 11 official MLB video pages with five localized titles; no new embed claims. Existing two click-to-load embeds and other profile source links unchanged. Gallery uses external links only, no automatic requests for video or thumbnails.
+- pujolal01: Road to 700 home runs — https://www.mlb.com/video/albert-pujols-journey-to-no-700
+- pujolal01: Home runs 699 and 700 — https://www.mlb.com/video/albert-pujols-historic-homers
+- ortizda01: 500th home run — https://www.mlb.com/redsox/video/ortiz-s-500th-mlb-homer-c474221883
+- ortizda01: Interview about home run 500 — https://www.mlb.com/video/papi-on-home-run-no-500-c474660883
+- sosasa01: 66th home run of 1998 — https://www.mlb.com/video/sosa-s-66th-home-run-of-1998-c1872557683
+- sosasa01: 60th home run of 1999 — https://www.mlb.com/video/sosa-hits-60th-home-run-of-1999-c28932317
+- martipe02: Five strikeouts in the 1999 All-Star Game — https://www.mlb.com/video/pedro-dominates-national-league-c26547399
+- martipe02: Nine perfect innings (1995) — https://www.mlb.com/video/pedro-loses-perfect-game-in-10th-978
+- sotoju01: Three-run homer — field view — https://www.mlb.com/video/field-view-juan-soto-s-three-run-homer
+- sotoju01: 428-foot home run — https://www.mlb.com/video/juan-soto-hammers-428-foot-home-run
+- valdeph01: Three strikeouts against Licey — https://www.mlb.com/es/video/phillips-valdez-poncha-a-tres-x6544
+- 140 simulated DOM gallery checks (all mapped players and missing register in five languages), legacy URL retention checked. No full browser or deployment test executed. Photo mapping unchanged (264). Alberto Rosario alternate indexed Commons search did not yield an individually licensed file; expanded category comparison pending.
