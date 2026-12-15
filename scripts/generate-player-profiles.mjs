@@ -82,18 +82,20 @@ function table(p,lang,kind,fields){const rows=[[config[lang][6],p.career[kind]],
 function profile(p,lang){const c=config[lang], years=Object.keys(p.seasons).sort(), desc=`${p.name} – ${c[1]}, ${years[0]}–${years.at(-1)}.`;return page(lang,p.id,p.name,desc,`${hero(p,lang,statValue)}<p>${c[1]}</p><p>${c[2]}: ${escapeHtml(p.city||"—")}</p>${details(p,lang)}${biography(p,lang)}${table(p,lang,"batting",["G","AB","H","HR","RBI","BB","SO","AVG"])}${table(p,lang,"pitching",["G","W","L","IP","ER","SO","BB","ERA","K/9","BB/9","K/BB"])}`)}
 
 function generate(players,sitemap,templates,baseFiles){validatePlayers(players);if(!Number.isInteger(baseFiles)||baseFiles<1||baseFiles+languages.length*(players.length+1)+1>20000)throw Error("Cloudflare file limit");if(!sitemap.endsWith("</urlset>"))throw Error("Invalid sitemap");const out=new Map([["review-profiles.css",reviewCSS]]),urls=[];for(const lang of languages){const c=config[lang], directory=route(lang);const sorted=[...players].sort((a,b)=>a.name.localeCompare(b.name,lang)||a.id.localeCompare(b.id));out.set(directory.slice(1)+"index.html",page(lang,"",c[0],c[1],`<h1>${c[0]}</h1><ul>${sorted.map(p=>`<li><a href="${route(lang,p.id)}">${escapeHtml(p.name)}</a></li>`).join("")}</ul>`));urls.push(origin+directory);for(const p of players){out.set(route(lang,p.id).slice(1)+"index.html",profile(p,lang));urls.push(origin+route(lang,p.id))}const key=`${lang}/players/index.html`,html=templates[key];if(typeof html!=="string"||html.split("</main>").length!==2)throw Error("Invalid directory template");out.set(key,html.replace("</main>",`<p><a href="${directory}">${c[0]}</a></p></main>`))}if(new Set(urls).size!==urls.length||urls.some(u=>sitemap.includes(`<loc>${u}</loc>`)))throw Error("Duplicate sitemap URL");out.set("sitemap.xml",sitemap.replace("</urlset>",urls.map(u=>`<url><loc>${u}</loc></url>`).join("")+"</urlset>"));return out}
-export {generate,profile,validatePlayers};
+function parseReviewArgs(args){if(!args.length)return null;if(args.length!==4||args[0]!=="--wikidata-review"||args.slice(1).some(x=>typeof x!=="string"||!x.trim()))throw Error("Usage: --wikidata-review players.json report.json approvals.json");return {players:args[1],report:args[2],approvals:args[3]}}
+export {generate,profile,validatePlayers,parseReviewArgs};
 function countFiles(dir){return fs.readdirSync(dir,{withFileTypes:true}).reduce((n,e)=>n+(e.isDirectory()?countFiles(path.join(dir,e.name)):1),0)}
 if(process.argv[1]&&pathToFileURL(path.resolve(process.argv[1])).href===import.meta.url){
  const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../public');
- let players=JSON.parse(fs.readFileSync(path.join(root,'data/players.json'),'utf8')).players;
- const args=process.argv.slice(2);
- if(args.length){if(args.length!==3||args[0]!=='--wikidata-review')throw Error('Usage: --wikidata-review report.json approvals.json');players=applyReviewed(players,JSON.parse(fs.readFileSync(args[1],'utf8')),JSON.parse(fs.readFileSync(args[2],'utf8')));}
+ const review=parseReviewArgs(process.argv.slice(2));
+ const playerData=JSON.parse(fs.readFileSync(review?review.players:path.join(root,'data/players.json'),'utf8'));
+ const players=review?applyReviewed(playerData.players,JSON.parse(fs.readFileSync(review.report,'utf8')),JSON.parse(fs.readFileSync(review.approvals,'utf8'))):playerData.players;
  const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
  const templates=Object.fromEntries(languages.map(l=>[l+'/players/index.html',fs.readFileSync(path.join(root,l,'players/index.html'),'utf8')]));
  const overlay=generate(players,sitemap,templates,countFiles(root));
  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'beisbolradar-review-'));
  fs.cpSync(root,tmp,{recursive:true});
+ if(review)fs.writeFileSync(path.join(tmp,'data/players.json'),JSON.stringify({...playerData,players})+'\n','utf8');
  for(const [name,html] of overlay){const dest=path.join(tmp,name);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,html,'utf8')}
  console.log('REVIEW ONLY: '+tmp+'; '+countFiles(tmp)+' files. Do not deploy before original-source verification.');
 }

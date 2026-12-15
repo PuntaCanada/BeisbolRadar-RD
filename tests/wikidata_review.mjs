@@ -22,3 +22,10 @@ assert.equal(photoCandidates(r,[exportPhoto(info)])[0].status,'license-candidate
 assert.equal(photoCandidates(r,[exportPhoto(info)])[0].approved,false);
 assert.equal(photoCandidates(r,[exportPhoto({...info,extmetadata:{...info.extmetadata,Restrictions:{value:'personality rights'}}})])[0].status,'manual-review');
 console.log('Wikimedia review fixtures passed (not live API evidence)');
+
+import {parseReviewArgs} from '../scripts/generate-player-profiles.mjs';
+assert.equal(parseReviewArgs([]),null);
+assert.equal(parseReviewArgs(['--wikidata-review','/tmp/history/players.json','report.json','approvals.json']).players,'/tmp/history/players.json');
+assert.throws(()=>parseReviewArgs(['--wikidata-review','report.json','approvals.json']));
+assert.throws(()=>parseReviewArgs(['--wikidata-review','','r','a']));
+assert.throws(()=>parseReviewArgs(['--deploy','p','r','a']));
