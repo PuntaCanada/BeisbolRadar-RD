@@ -32,3 +32,15 @@ Continue the category index, skipping existing visibleMedia IDs. Check each indi
 - José Cuas: File:Jose Cuas (52003270456) (cropped).jpg; direct description page retrieval failed.
 - Eude Brito, Wilkin Castillo, Rhiner Cruz: category discovery returned relevant category mentions but no individual licensed file verified. Next use actual player category links; no immediate repetition of the same search.
 - No binary retrieval, visual verification or live deployment tested.
+
+## Batch — 167 mappings (2026-12-15)
+
+Individual Commons description pages retrieved and reviewed:
+- albural01: [Al Alburquerque on August 12, 2011.jpg](https://commons.wikimedia.org/wiki/File:Al_Alburquerque_on_August_12,_2011.jpg), Keith Allison, CC BY-SA 2.0; revision 1133767711.
+- alcanse01: [Sergio Alcantara (42201094221).jpg](https://commons.wikimedia.org/wiki/File:Sergio_Alcantara_(42201094221).jpg), Jeffrey Hyde, CC BY-SA 2.0; revision 1018983605; Wikidata Q72904091.
+- ariasjo01: [Joaquín Arias on June 14, 2012.jpg](https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Arias_on_June_14,_2012.jpg), Aunti Juli, crop UCinternational, CC BY 2.0.
+- astacpe01: [Pedro Astacio.jpg](https://commons.wikimedia.org/wiki/File:Pedro_Astacio.jpg), Rudi Riet (randomduck), CC BY-SA 2.0; revision 1143693427.
+- cabreda01: [Daniel Cabrera on June 28, 2007 (1).jpg](https://commons.wikimedia.org/wiki/File:Daniel_Cabrera_on_June_28,_2007_(1).jpg), Keith Allison, CC BY-SA 2.0.
+- Arismendy Alcantara and Antonio Alfonseca already had mappings; no changes made.
+- Raul Alcantara, Victor Alcantara, Jose Arredondo and Orlando Calixte: targeted indexed Commons file searches did not yield an individually reviewed file in this batch. Orlando Calixte category mentions found; navigate category directly next time rather than repeating identical search.
+- 25 simulated DOM tests passed; actual binary retrieval, visual verification and production deployment not tested. Integration commit 6432b4a7a6e1f2469bc4f6c24b738a7edfce2176 (commit message says seven, actual new mappings five).
