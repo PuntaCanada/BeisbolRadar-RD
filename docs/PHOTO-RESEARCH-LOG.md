@@ -305,3 +305,14 @@ Individual Commons description pages retrieved and reviewed:
 - sotoju01: 428-foot home run — https://www.mlb.com/video/juan-soto-hammers-428-foot-home-run
 - valdeph01: Three strikeouts against Licey — https://www.mlb.com/es/video/phillips-valdez-poncha-a-tres-x6544
 - 140 simulated DOM gallery checks (all mapped players and missing register in five languages), legacy URL retention checked. No full browser or deployment test executed. Photo mapping unchanged (264). Alberto Rosario alternate indexed Commons search did not yield an individually licensed file; expanded category comparison pending.
+
+
+## Gallery title localization (2026-12-15)
+- Localized all 26 previously generic video titles in es/en/de/fr/it, using existing clip descriptions and URL slugs. Preserved all 37 existing gallery links. Added six previously researched MLB URLs (not re-fetched in this batch):
+- ramirma02: https://www.mlb.com/video/manny-s-500th-home-run-c2811215 — 500th home run
+- canoro01: https://www.mlb.com/video/cano-s-300th-career-home-run-c1844267683 — 300th home run
+- colonba01: https://www.mlb.com/video/colon-s-first-career-home-run-c669453283 — First career home run
+- cruzne02: https://www.mlb.com/video/nelson-cruz-homers-40-on-a-fly-ball-to-center-field — 400th home run
+- cruzne02: https://www.mlb.com/video/nelson-cruz-s-first-career-hr — First career home run
+- cruzne02: https://www.mlb.com/video/nelson-cruz-s-453-foot-home-run — 453-foot home run
+- 155 simulated DOM gallery checks passed. No real browser or live playback test. Photo count unchanged; Elvis Alvarado crop https://commons.wikimedia.org/wiki/File:Elvis_Alvarado_(53120396506)_(cropped).jpg lists CC BY 2.0 but EXIF specifies BY-NC-SA; withheld pending original license clarification. Alberto Rosario and Jose Leclerc category requests failed. No new photo approval.
