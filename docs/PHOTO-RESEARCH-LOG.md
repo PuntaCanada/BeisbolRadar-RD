@@ -359,3 +359,16 @@ Individual Commons description pages retrieved and reviewed:
 - jimenub01: https://www.mlb.com/rockies/video/jimenez-s-no-hitter-c7513757 — Rockies’ first no-hitter
 - Vladimir Guerrero Jr. eligibility review: MLB ID 665489, born 1999-03-16 Montreal, raised Dominican Republic, named to DR 2026 WBC roster. Sources https://www.mlb.com/player/vladimir-guerrero-jr-665489 ; https://www.mlb.com/amp/news/vladimir-guerrero-jr-debut-faq.html ; https://www.mlb.com/bluejays/news/fernando-tatis-jr-joins-dominican-republic-world-baseball-classic-roster . Proposed separate heritage cohort with explicit birthplace and evidence; no change to birthplace cohort or stats, no player imported. Technical import validation pending.
 - 225 simulated gallery and 15 simulated photo checks passed across five languages. No real browser, live playback, image bytes or deployment verification.
+
+
+## Further MLB category media (2026-12-15)
+- caminju01: https://commons.wikimedia.org/wiki/File:JuniorCaminero.jpg — Raysfanjake1984, zero/1.0; individual description/license page retrieved. Caminero revision 1301070592, Cruz 1193647612, Espinal 948014663. Crop source licenses not independently rechecked.
+- cruzon01: https://commons.wikimedia.org/wiki/File:Oneil%20Cruz%20at%20bat%20(51509890653)%20(cropped).jpg — Minda Haas Kuhlmann (crop: Denniscabrams), by/2.0; individual description/license page retrieved. Caminero revision 1301070592, Cruz 1193647612, Espinal 948014663. Crop source licenses not independently rechecked.
+- espinsa01: https://commons.wikimedia.org/wiki/File:Santiago%20Espinal%20(cropped).jpg — All-Pro Reels (crop: Denniscabrams), by-sa/2.0; individual description/license page retrieved. Caminero revision 1301070592, Cruz 1193647612, Espinal 948014663. Crop source licenses not independently rechecked.
+- caminju01: https://www.mlb.com/video/junior-caminero-s-475-foot-home-run — official indexed video page.
+- caminju01: https://www.mlb.com/video/junior-caminero-s-469-foot-home-run — official indexed video page.
+- caminju01: https://www.mlb.com/video/junior-caminero-s-460-foot-home-run — official indexed video page.
+- cruzon01: https://www.mlb.com/video/oneil-cruz-s-513-foot-home-run — official indexed video page.
+- cruzon01: https://www.mlb.com/video/oneil-cruz-hits-a-442-foot-home-run — official indexed video page.
+- Created separate review/heritage-candidates.json with sourced Guerrero Jr. career milestones and explicit exclusion from birthplace totals. No public import or full season totals. Existing statistics files untouched.
+- 235 simulated gallery and 15 simulated photo checks passed across five languages. No real browser, media playback, deployment or full G–Z comparison. Other A–F candidates not individually reviewed in this batch.

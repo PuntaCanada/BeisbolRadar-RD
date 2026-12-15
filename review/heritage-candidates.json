@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "cohort": "heritage-review",
+  "includeInBirthplaceStatistics": false,
+  "players": [
+    {
+      "mlbId": 665489,
+      "name": "Vladimir Guerrero Jr.",
+      "birthDate": "1999-03-16",
+      "birthplace": {
+        "city": "Montreal",
+        "country": "CA"
+      },
+      "status": "review-candidate",
+      "milestones": [
+        {
+          "date": "2019-04-26",
+          "event": "MLB debut"
+        },
+        {
+          "date": "2019-05-14",
+          "event": "First two MLB home runs"
+        },
+        {
+          "date": "2023-07-10",
+          "event": "Home Run Derby winner"
+        }
+      ],
+      "sources": [
+        "https://www.mlb.com/stories/vladimir-guerrero-jr-career-timeline",
+        "https://www.mlb.com/news/vladimir-guerrero-jr-s-first-career-home-run"
+      ],
+      "videos": [
+        "https://www.mlb.com/video/vlad-jr-s-1st-pair-of-home-runs",
+        "https://www.mlb.com/video/field-view-vladimir-guerrero-jr-s-first-hr-of-2026"
+      ]
+    }
+  ]
+}
