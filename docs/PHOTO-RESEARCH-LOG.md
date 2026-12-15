@@ -398,3 +398,18 @@ Individual Commons description pages retrieved and reviewed:
 - clasejo01: https://www.mlb.com/video/jonatan-clase-s-three-run-homer-1 — Three-run homer in 2026
 - clasejo01: https://www.mlb.com/video/jonatan-clase-homers-1-on-a-fly-ball-to-center-field — Game-tying homer in 2025
 - 240 simulated gallery and 20 simulated photo checks passed, JS parsed. No actual browser, media playback or deployment verified. Heritage and historical data untouched. Other A–F candidates not individually resolved.
+
+
+## G–Z individual media batch (2026-12-15)
+- gonzaos01: https://commons.wikimedia.org/wiki/File:Oscar%20Gonzalez%20with%20Tohoku%20Rakuten.jpg — Hotta Akahane, by-sa/4.0; individual Commons page retrieved and register name matched.
+- penaje02: https://commons.wikimedia.org/wiki/File:2025%20Astros-Cardinals%20Apr%2014%20Jeremy%20Pe%C3%B1a.png — Johnmaxmena2, by/4.0; individual Commons page retrieved and register name matched.
+- morelch01: https://commons.wikimedia.org/wiki/File:Christopher%20Morel%20(Rays)%20on%20film%20(cropped).jpg — Captain Parmenter (crop: Denniscabrams), by/4.0; individual Commons page retrieved and register name matched.
+- perdoge01: https://commons.wikimedia.org/wiki/File:GeraldoPerdomo.jpg — Reunion, by/4.0; individual Commons page retrieved and register name matched.
+- Gonzalez revision 1097197136 (Rakuten outfielder, own work); Peña 1276981669 (Astros shortstop, own work); Morel 1271576308, crop by Denniscabrams, original page also retrieved and CC BY 4.0 confirmed; Perdomo 1271600430, own work, author also confirmed in EXIF. No image bytes downloaded. Identity based on captions/categories and register names, not facial comparison.
+- penaje02: https://www.mlb.com/video/pena-s-memorable-postseason — 2022 postseason highlights; official MLB indexed result.
+- penaje02: https://www.mlb.com/video/jeremy-pena-on-world-series-mvp — World Series MVP interview; official MLB indexed result.
+- penaje02: https://www.mlb.com/video/field-view-jeremy-pena-s-solo-home-run-x7308 — Solo homer from field view; official MLB indexed result.
+- perdoge01: https://www.mlb.com/video/measuring-the-stats-on-geraldo-perdomo-s-home-run-x7899 — Home run analysis; official MLB indexed result.
+- perdoge01: https://www.mlb.com/video/an-animated-look-at-geraldo-perdomo-s-home-run — Animated home run; official MLB indexed result.
+- perdoge01: https://www.mlb.com/video/geraldo-perdomo-s-home-run-through-bat-tracking-data-x6570 — Home run: bat tracking data; official MLB indexed result.
+- 250 simulated gallery and 20 simulated photo checks passed; JS syntax parsed. No browser, live playback or deployment verified. Remaining eight requested names not individually resolved; no changes to heritage or historical data.
