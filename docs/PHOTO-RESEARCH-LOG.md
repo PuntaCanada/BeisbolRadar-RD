@@ -152,3 +152,11 @@ Individual Commons description pages retrieved and reviewed:
 - Randor Bierd 2008.jpg listed in Baltimore Orioles team category; no linked individual page exposed in retrieved text. José Valdez searches returned unrelated results; team-specific review pending for both IDs.
 - Category A–H selected-name register comparison identified 20 unmapped IDs; five integrated. Remaining: alvarel01, barrelu01, canaral01, castial01, castrbi01, depaujo02, diazmi02, duranca01, duranez01, encarje01, flories01, garciro03, guzmajo03, hernael02, ogandcr01. This was a subset of category names, not exhaustive extraction.
 - 25 simulated DOM checks passed; no actual image-byte or production browser check. Integration commit 00ecf2286349341f3ee134ad3aed7af96bd3395b.
+
+## Batch — 209 mappings (2026-12-15)
+- canaral01: Alexander Canario (52372277507) (cropped).jpg — Minda Haas Kuhlmann, crop Denniscabrams, CC BY 2.0; Commons revision 1275313630, named description, Iowa Cubs 2022, Wikidata usage Q110403054; register name matched, register QID absent.
+- flories01: Estevan Florial on July 17, 2022.jpg — Jeffrey Hayes, crop UCinternational, CC BY 2.0; revision 1285652067, named description and player category.
+- duranez01: Ezequiel Duran Texas Rangers at Oakland Athletics - May 12, 2023 (52910341611) (cropped).jpg — Adam Moss, crop 唐貴台湾棒球好開示, CC BY-SA 2.0; retrieved through Category:Ezequiel Duran (birth date 1999-05-22 matches register), named filename and category, not visually checked.
+- Joel Guzman (1190261943).jpg rejected: accordion musician Q1477231, not baseball player Q6119973. Correct category has nine files; individual review pending.
+- MLB official video pages identified: https://www.mlb.com/video/david-ortiz-hits-home-run-no-500 and https://www.mlb.com/video/pedro-martinez-s-17-k-game. Derived unified-player embed URL retrieval failed in web tool; not added as verified embeds. Other candidates pending, not claimed searched.
+- 15 simulated DOM checks passed. No live image spot-check or deployment verification this batch.
