@@ -140,3 +140,15 @@ Individual Commons description pages retrieved and reviewed:
 - Direct file requests inaccessible: Randor Bierd 2008.jpg; José Valdez on July 31, 2015.jpg; Jose Valdez (97425771) (cropped).jpg. Two José Valdez register identities (1983 and 1990); no assignment made. Avoid repeating identical direct requests; use team category links.
 - Eight already mapped players skipped. Samuel Deduno exact name not returned in initial register extraction; resolve alias before assignment.
 - Five simulated DOM tests passed; actual image bytes, visual identity and live deployment not tested. Integration commit 77911fea259a4d49cf9dbd496103f0621830c82d.
+
+## Batch — 206 mappings (2026-12-15)
+- delaceu01: [EulogioDeLaCruz.jpg](https://commons.wikimedia.org/wiki/File:EulogioDeLaCruz.jpg) — Rabbethan (English Wikipedia), CC BY-SA/3.0. Individual description and license inspected via category links.
+- delarto01: [CD-De-La-Rosa-2.jpg](https://commons.wikimedia.org/wiki/File:CD-De-La-Rosa-2.jpg) — Cake6, CC BY-SA/3.0. Individual description and license inspected via category links.
+- gomezma01: [Mauro Gómez on May 7, 2007.jpg](https://commons.wikimedia.org/wiki/File:Mauro%20G%C3%B3mez%20on%20May%207%2C%202007.jpg) — Joel Dinda (crop: UCinternational), CC BY/2.0. Individual description and license inspected via category links.
+- hansoal01: [20170718 Dodgers-WhiteSox Alen Hanson (cropped).jpg](https://commons.wikimedia.org/wiki/File:20170718%20Dodgers-WhiteSox%20Alen%20Hanson%20(cropped).jpg) — TonyTheTiger (crop: Denniscabrams), CC BY-SA/4.0. Individual description and license inspected via category links.
+- hernaan01: [8TH 6540 Anderson Hernández (cropped).jpg](https://commons.wikimedia.org/wiki/File:8TH%206540%20Anderson%20Hern%C3%A1ndez%20(cropped).jpg) — MissChatter (crop: UCinternational), CC BY/2.0. Individual description and license inspected via category links.
+- Deduno category Q3471103; all three file descriptions retrieved. Existing mapping Samuel Deduno on June 27, 2013.jpg (Benjamin Reed, crop UCinternational, BY-SA 2.0) confirmed, Flickr review 2014-07-20. Alternatives DedunoMN.JPG (Kaskelcarson, BY-SA 3.0) and Samuel Deduno 2011.jpg (SD Dirk, BY 2.0, Flickr review 2011-04-29). No duplicate added.
+- Bill Castro Royals.jpg withheld: US public domain only with explicit Germany copyright warning. Group photograph alternative pending.
+- Randor Bierd 2008.jpg listed in Baltimore Orioles team category; no linked individual page exposed in retrieved text. José Valdez searches returned unrelated results; team-specific review pending for both IDs.
+- Category A–H selected-name register comparison identified 20 unmapped IDs; five integrated. Remaining: alvarel01, barrelu01, canaral01, castial01, castrbi01, depaujo02, diazmi02, duranca01, duranez01, encarje01, flories01, garciro03, guzmajo03, hernael02, ogandcr01. This was a subset of category names, not exhaustive extraction.
+- 25 simulated DOM checks passed; no actual image-byte or production browser check. Integration commit 00ecf2286349341f3ee134ad3aed7af96bd3395b.
