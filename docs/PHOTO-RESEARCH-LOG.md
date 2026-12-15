@@ -413,3 +413,19 @@ Individual Commons description pages retrieved and reviewed:
 - perdoge01: https://www.mlb.com/video/an-animated-look-at-geraldo-perdomo-s-home-run — Animated home run; official MLB indexed result.
 - perdoge01: https://www.mlb.com/video/geraldo-perdomo-s-home-run-through-bat-tracking-data-x6570 — Home run: bat tracking data; official MLB indexed result.
 - 250 simulated gallery and 20 simulated photo checks passed; JS syntax parsed. No browser, live playback or deployment verified. Remaining eight requested names not individually resolved; no changes to heritage or historical data.
+
+
+## Individual G–Z media review (2026-12-15)
+- lunahe01: https://commons.wikimedia.org/wiki/File:Hector%20Luna%202012.jpg — Keith Allison, by-sa/2.0; individual Commons description and license inspected, name matched to register.
+- marinjh01: https://commons.wikimedia.org/wiki/File:Jhan%20Mari%C3%B1ez%20pitching%2C%20November%2012%2C%202023%20-%201-00018.jpg — D. Benjamin Miller, zero/1.0; individual Commons description and license inspected, name matched to register.
+- merceye01: https://commons.wikimedia.org/wiki/File:Yerm%C3%ADn%20Mercedes%20batting%20for%20the%20Washington%20Nationals%20organization%20in%202012%20Extended%20Spring%20Training.jpg — Bryan Green (crop: 佾珜), by-sa/2.0; individual Commons description and license inspected, name matched to register.
+- noeljh01: https://commons.wikimedia.org/wiki/File:Jhonkensy%20Noel%20(52649986208).jpg — Erik Drost, by/2.0; individual Commons description and license inspected, name matched to register.
+- Luna: current original replaces earlier upload, Flickr review 2012-07-16; Mariñez own work CC0, revision 1262843314; Mercedes Flickr review 2021-05-29, crop credit retained as listed; Noel Flickr review 2023-01-26. Luis Guerrero file https://commons.wikimedia.org/wiki/File:Luis_Guerrero_(6St7l7JAnRM).png lists CC BY 4.0, YouTube source license not independently confirmed; held. Andy Marté 2006 Navy photo is US public domain, held pending alternative license review; Indians (3870722019).jpg opened but license not yet resolved. Alfredo Griffin and Ronny Mauricio category URLs inaccessible. No image bytes downloaded.
+- noeljh01: https://www.mlb.com/video/jhonkensy-noel-homers-1-on-a-fly-ball-to-center-field — Home run in first MLB at-bat; official MLB search result.
+- noeljh01: https://www.mlb.com/guardians/video/jhonkensy-noel-on-homering-in-first-career-mlb-at-bat — Debut interview; official MLB search result.
+- noeljh01: https://www.mlb.com/video/jhonkensy-noel-hits-a-450-foot-home-run — 450-foot home run; official MLB search result.
+- noeljh01: https://www.mlb.com/video/jhonkensy-noel-on-his-game-tying-home-run — Game-tying homer interview; official MLB search result.
+- mauriro01: https://www.mlb.com/video/ronny-mauricio-homers-1-on-a-fly-ball-to-right-center-field-nwuk1n/ — 456-foot home run; official MLB search result.
+- mauriro01: https://www.mlb.com/video/a-deep-dive-into-ronny-mauricio-s-home-run-x5517 — Home run analysis; official MLB search result.
+- mauriro01: https://www.mlb.com/video/jose-fermin-in-play-run-s-to-ronny-mauricio — Go-ahead home run; official MLB search result.
+- 260 simulated gallery and 20 simulated photo checks passed; syntax parsed. No real browser, live playback or deployment verified. Heritage and historical data untouched.
