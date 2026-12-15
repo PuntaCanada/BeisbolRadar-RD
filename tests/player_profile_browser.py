@@ -44,13 +44,17 @@ with sync_playwright() as p:
    assert page.locator('tbody a').get_attribute('href').endswith('/players/?id=abadfe01')
    mount(lang,query='?id=abadfe01')
    assert page.locator('.profile-hero h2').inner_text()=='Fernando Abad'
-   assert page.locator('.player-facts dd').count()==2
+   assert page.locator('.player-facts dd').count()==3
+   assert page.locator('.register-sources a[href="https://www.mlb.com/player/472551"]').count()==1
+   assert page.locator('.register-sources a[href="https://www.wikidata.org/wiki/Q3049069"]').count()==1
+   assert page.locator('.register-sources a[href="https://opendatacommons.org/licenses/by/1-0/"]').count()==1
    assert page.locator('table').count()==2
    assert page.locator('.tools nav a[lang=de]').get_attribute('href').endswith('/de/players/?id=abadfe01')
    for id in ['beltrad01','guerrvl01','martipe02','ortizda01','maricju01']:
     mount(lang,query='?id='+id)
     assert page.locator('.player-facts dd').count()==4
-    assert page.locator('.player-sources a').count()==5
+    assert page.locator('.player-sources:not(.register-sources) a').count()==5
+    assert page.locator('.register-sources a[href="https://opendatacommons.org/licenses/by/1-0/"]').count()==1
     assert page.locator('table').count()==(2 if id in ['martipe02','maricju01'] else 1)
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     checks+=1
