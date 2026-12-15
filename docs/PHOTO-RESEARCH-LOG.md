@@ -429,3 +429,16 @@ Individual Commons description pages retrieved and reviewed:
 - mauriro01: https://www.mlb.com/video/a-deep-dive-into-ronny-mauricio-s-home-run-x5517 — Home run analysis; official MLB search result.
 - mauriro01: https://www.mlb.com/video/jose-fermin-in-play-run-s-to-ronny-mauricio — Go-ahead home run; official MLB search result.
 - 260 simulated gallery and 20 simulated photo checks passed; syntax parsed. No real browser, live playback or deployment verified. Heritage and historical data untouched.
+
+
+## Additional individually reviewed media (2026-12-15)
+- griffal01: https://commons.wikimedia.org/wiki/File:Alfredo%20Griffin%20first%20base%20coach.jpg — EricEnfermero, by-sa/3.0; individual Commons file description and license inspected; matched register name.
+- jerezwi01: https://commons.wikimedia.org/wiki/File:Williams%20Jerez%20pitching%2C%20November%2012%2C%202023%20-%201-00021.jpg — D. Benjamin Miller, zero/1.0; individual Commons file description and license inspected; matched register name.
+- lizra01: https://commons.wikimedia.org/wiki/File:Radhames%20Liz.jpg — Djh57, by-sa/3.0; individual Commons file description and license inspected; matched register name.
+- paredji01: https://commons.wikimedia.org/wiki/File:Jimmy%20Paredes%20on%20May%2015%2C%202015.jpg — Keith Allison, by-sa/2.0; individual Commons file description and license inspected; matched register name.
+- pegueca01: https://commons.wikimedia.org/wiki/File:Carlos%20Peguero%20on%20May%2010%2C%202011.jpg — Keith Allison, by-sa/2.0; individual Commons file description and license inspected; matched register name.
+- Griffin alternative own-work coach photograph 2013-06-29; Jerez own work CC0, revision 1262843537; Liz own work 2010-03-11; Paredes Flickr license review 2015-05-19, revision 1227125879; Peguero file description credits Keith Allison and CC BY-SA 2.0. Andy Marté file request inaccessible; Mauricio alternative Ronny Mauricio (53179407803).jpg and Moronta crop individual requests inaccessible. No new Luis Guerrero original license evidence. Francis Martes, Yunior Marte, Juan Minaya, Wily Mo Peña not individually reviewed in this batch.
+- martian02: https://www.mlb.com/video/a-j-minter-in-play-run-s-to-angel-martinez — Go-ahead two-run homer; official MLB indexed result.
+- martian02: https://www.mlb.com/video/angel-martinez-hits-home-run-after-11-pitch-at-bat — Home run after an 11-pitch at-bat; official MLB indexed result.
+- martian02: https://www.mlb.com/video/field-view-angel-martinez-two-run-home-run — Two-run homer from field view; official MLB indexed result.
+- 265 simulated gallery and 25 simulated photo checks passed; syntax parsed. No real browser, image bytes, live playback or deployment verified. Heritage and historical data untouched.
