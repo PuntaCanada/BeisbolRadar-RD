@@ -211,3 +211,14 @@ Individual Commons description pages retrieved and reviewed:
 - Flickr license reviews: Lopez 2016-08-25, Lake 2015-12-06, Mateo 2020-05-17. Ogando own work CC0. Mesa selected CC BY-SA 3.0 from offered licenses. Pache and Mejia derivative file licenses inspected, original source review not independently repeated.
 - Direct official MLB links added: https://www.mlb.com/video/jorge-mateo-s-smooth-spinning-play ; https://www.mlb.com/video/cristian-pache-makes-a-diving-catch-to-end-the-1st ; https://www.mlb.com/video/reynaldo-lopez-strikes-out-six-in-scoreless-start ; https://www.mlb.com/video/francisco-mejia-s-four-hit-game-x9080. Not verified embeds.
 - 35 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Remaining 16 I–P candidates not individually reviewed in this batch.
+
+
+## Batch — 234 mappings (2026-12-15)
+- paulife01: [201205025-0822a Felipe Paulino.jpg](https://commons.wikimedia.org/wiki/File:201205025-0822a%20Felipe%20Paulino.jpg), Keith Allison, by-sa/2.0; individual Commons description/license and register name Felipe Paulino checked.
+- pauliro01: [Ronny Paulino on June 19, 2009.jpg](https://commons.wikimedia.org/wiki/File:Ronny%20Paulino%20on%20June%2019%2C%202009.jpg), humbertomoreno (crop: UCinternational), by/2.0; individual Commons description/license and register name Ronny Paulino checked.
+- motagu01: [DSC 6766.NEF Guillermo Mota.jpg](https://commons.wikimedia.org/wiki/File:DSC%206766.NEF%20Guillermo%20Mota.jpg), david owen (crop: UCinternational), by/2.0; individual Commons description/license and register name Guillermo Mota checked.
+- munozya01: [Yairo Munoz profile 2018.jpg](https://commons.wikimedia.org/wiki/File:Yairo%20Munoz%20profile%202018.jpg), Johnmaxmena2, by-sa/4.0; individual Commons description/license and register name Yairo Munoz checked.
+- marteje01: [Jefry Marte (29244881140).jpg](https://commons.wikimedia.org/wiki/File:Jefry%20Marte%20(29244881140).jpg), vpking, by-sa/2.0; individual Commons description/license and register name Jefry Marte checked.
+- Flickr license reviews: Felipe Paulino 2012-05-27, Ronny Paulino 2009-07-03, Mota 2008-12-21, Marte 2021-04-16; Munoz own work CC BY-SA 4.0.
+- Direct official MLB link: https://www.mlb.com/video/munoz-s-solo-long-ball-c2132704483. Not verified embed.
+- 25 simulated DOM photo checks passed across five languages. No real browser, image-byte or deployment test executed. Remaining eleven I–P candidates not individually reviewed in this batch.
