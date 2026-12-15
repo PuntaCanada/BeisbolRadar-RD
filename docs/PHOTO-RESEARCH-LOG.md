@@ -481,3 +481,13 @@ Individual Commons description pages retrieved and reviewed:
 - sirijo01: https://www.mlb.com/video/jose-siri-hammers-106-0-mph-home-run — 106 mph home run; official MLB indexed result.
 - sirijo01: https://www.mlb.com/video/jose-siri-homers-1-on-a-fly-ball-to-left-field-c46df8 — First homer of 2026; official MLB indexed result.
 - 285 simulated gallery and 15 simulated photo checks passed; syntax parsed. No browser, playback or deployment verified. Heritage and historical data untouched.
+
+
+## Media integration (2026-12-15)
+- taveros01: https://commons.wikimedia.org/wiki/File:Oscar_Taveras_(15018070653).jpg — Keith Allison, CC BY-SA 2.0, Commons revision 1225198136; Flickr review 2014-10-27. Structured depicts includes Oscar Taveras and Caleb Joseph. Original composition retained; no visual verification.
+- mauriro01: https://www.mlb.com/video/ronny-mauricio-s-first-homer-of-spring-training — First spring training homer 2026; official MLB indexed result.
+- mauriro01: https://www.mlb.com/video/ronny-mauricio-hits-111-3-mph-421-foot-home-run — 111.3 mph home run; official MLB indexed result.
+- mauriro01: https://www.mlb.com/video/ronny-mauricio-s-incredible-home-plate-performance — Three-homer game; official MLB indexed result.
+- mauriro01: https://www.mlb.com/video/ronny-mauricio-s-go-ahead-home-run — Go-ahead homer for Licey; official MLB indexed result.
+- mauriro01: https://www.mlb.com/video/ronny-mauricio-is-safe-at-first-after-a-review — Safe at first after review; official MLB indexed result.
+- Existing Mauricio links retained, duplicates excluded. Five language title slots checked for all five new clips; register identity checked. No browser, image loading, playback or deployment verified. Mauricio photo exact filename unresolved; not added.
