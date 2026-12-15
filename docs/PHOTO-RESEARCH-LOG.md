@@ -160,3 +160,10 @@ Individual Commons description pages retrieved and reviewed:
 - Joel Guzman (1190261943).jpg rejected: accordion musician Q1477231, not baseball player Q6119973. Correct category has nine files; individual review pending.
 - MLB official video pages identified: https://www.mlb.com/video/david-ortiz-hits-home-run-no-500 and https://www.mlb.com/video/pedro-martinez-s-17-k-game. Derived unified-player embed URL retrieval failed in web tool; not added as verified embeds. Other candidates pending, not claimed searched.
 - 15 simulated DOM checks passed. No live image spot-check or deployment verification this batch.
+
+
+## Batch — 210 mappings (2026-12-15)
+- depaujo02: [José de Paula pitching for the New York Yankees in 2015 spring training (Cropped).jpg](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_Paula_pitching_for_the_New_York_Yankees_in_2015_spring_training_(Cropped).jpg), apardavila, crop uploaded by Yyang Sr. GakupoKaito, CC BY-SA 2.0; revision 1302640365; Flickr review 2021-11-11; Q18817829 and 1988-03-04 match register.
+- Ezequiel Duran already mapped at parent; individual file page reconfirmed, no duplicate.
+- Official direct MLB links for Pedro Martinez (17 strikeouts) and David Ortiz (2004 ALCS walk-off homer) added using existing localized video label. Not represented as embeds. Sources: https://www.mlb.com/video/pedro-martinez-s-17-k-game ; https://www.mlb.com/video/ortiz-s-walk-off-homer-c7036581.
+- Static media-map and URL checks passed for all five language keys. No DOM/browser, image-byte or deployment test executed in this batch.
