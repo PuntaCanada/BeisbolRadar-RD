@@ -17,7 +17,7 @@ try:
     for lang in ('es','en','de','fr','it'):
      page.goto('http://127.0.0.1:8767/'+lang+'/')
      page.wait_for_selector('main[data-ready=true]')
-     assert page.locator('#count-players').inner_text()=='930'
+     assert page.locator('#count-players').inner_text()=='958'
      assert page.locator('#leaders .rank-row').count()==5
      assert page.locator('#decades progress').count()>0
      assert page.locator('#recent .score-row').count()==5
@@ -42,6 +42,7 @@ try:
      assert page.locator('.scroll-hint').count()==2
      if lang=='es': page.screenshot(path=f'visual-review/{lang}-{width}-{theme}-profile.png',full_page=True)
      page.goto('http://127.0.0.1:8767/'+lang+'/mlb/')
+     page.locator('#game-season').select_option('2025')
      page.locator('input[type=search]').fill('20250318')
      page.locator('tbody tr').first.wait_for()
      assert page.locator('tbody tr').count()>0

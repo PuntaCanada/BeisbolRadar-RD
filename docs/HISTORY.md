@@ -21,3 +21,18 @@ Offline generator now produces responsive profile headers, career summary cards,
 
 ## Wikimedia discovery pipeline (2026-12-15)
 See docs/WIKIMEDIA-REVIEW.md. Candidate-only offline query planning, exact ID matching, date precision and ambiguity checks, Commons metadata triage and explicit review input for the profile generator. No original archive/API JSON or photo bytes obtained; no changes to public files, original_verified or production release gates.
+
+## 2026 supplement — 2026-12-18
+The actual Retrosheet season CSV and biographical ZIPs were retrieved from
+https://www.retrosheet.org/downloads/2026/2026csvs.zip and https://www.retrosheet.org/downloads/biodata.zip.
+The December 2026 release grants reuse with the prominent notice on the website.
+The supplement is stored separately in public/data/retrosheet-2026.json (SHA-256 c80c6b5cd468b933c43b7a2036bac19a23137ed3be30e71bf0c2165388f52c19); original 2025 files and their provenance remain unchanged.
+The importer checks 2,429 regular-season games against all 30 MLB standings records (wins, losses, runs scored and allowed); checks Juan Soto's seven batting totals against MLB's 2026 season endpoint; excludes postseason/All-Star appearances; validates unique game-player-team rows, country of birth and player identity using normalized name plus debut year. 139 Dominican-born players include 28 2026 debutants, each assigned a namespaced Retrosheet ID. All existing Lahman IDs and historical seasons are retained. The merged archive has 958 players, 5,100 player seasons and 4,859 games (2025–2026). Runtime merging refuses duplicate player IDs, duplicate Retrosheet IDs, overlapping seasons or duplicate games; when a future Lahman 2026 edition is adopted, retire the 2026 player overlay after reconciling IDs and totals. No scheduled refresh or source-rights change. The previously documented 2026 binary access blocker is resolved for the CSV archives; original SABR verification and the offline static-profile publication gate are unchanged.
+
+Reproduce with:
+```
+python scripts/import_retrosheet_2026.py public/data 2026csvs.zip biodata.zip standings.json soto.json
+node tests/archive_2026.mjs
+node tests/stats_filters.mjs
+```
+Validation JSON endpoints: https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026&standingsTypes=regularSeason and https://statsapi.mlb.com/api/v1/people/665742/stats?stats=season&group=hitting&season=2026 . Input SHA-256 digests are recorded in the supplement.

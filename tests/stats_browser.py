@@ -49,6 +49,7 @@ try:
     assert page.locator('tbody tr').count()>0
     assert all('New York Yankees' in text for text in page.locator('tbody tr').all_text_contents())
     page.locator('.filter-reset').click()
+    page.locator('#game-season').select_option('2025')
     page.locator('input[type=search]').fill('20250318')
     page.locator('tbody tr').first.wait_for()
     expected={'es':'18/03/2025','en':'03/18/2025','de':'18.03.2025','fr':'18/03/2025','it':'18/03/2025'}[lang]

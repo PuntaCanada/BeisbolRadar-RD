@@ -8,7 +8,7 @@ class Sponsorship(unittest.TestCase):
   for l in ('es','en','de','fr','it'):
    h=(P/l/'sponsorship/index.html').read_text()
    self.assertIn('class="hero"',h)
-   self.assertIn('930',h)
+   self.assertIn('958',h)
    self.assertNotIn('mailto:',h)
    self.assertNotIn('wa.me',h)
  def test_csp(self):
