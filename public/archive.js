@@ -31,14 +31,27 @@
     if(supplement.games.some(g=>!g.date.startsWith(String(supplement.year))))throw Error('Invalid game year');
     return {...base,games};
   }
-  let supplementPromise;
+  function mergeDetail(base,supplement,detail,name){
+    if(detail.year!==supplement.year||detail.sourceSha256!==supplement.sha256['2026csvs.zip']||
+       Object.keys(detail.teams).length!==supplement.players.length||
+       supplement.players.some(p=>!Array.isArray(detail.teams[p.id])||!detail.teams[p.id].length)||
+       new Set(detail.postseason.map(g=>[g.date,g.number,g.away,g.home].join('|'))).size!==detail.postseason.length)
+      throw Error('Invalid archive detail');
+    if(name==='players'){
+      const data=mergePlayers(base,supplement);
+      for(const p of data.players)if(Object.hasOwn(detail.teams,p.id))p.seasonTeams={[detail.year]:detail.teams[p.id]};
+      return data;
+    }
+    return {...mergeGames(base,supplement),postseason:detail.postseason};
+  }
+  let supplementPromise,detailPromise;
   async function get(name){
     const r=await fetch('/data/'+name+'.json');if(!r.ok)throw Error('Archive unavailable');return r.json();
   }
   async function load(name){
-    const [base,supplement]=await Promise.all([get(name),supplementPromise??=get('retrosheet-2026')]);
+    const [base,supplement,detail]=await Promise.all([get(name),supplementPromise??=get('retrosheet-2026'),detailPromise??=get('retrosheet-2026-detail')]);
     if(supplement.year!==2026)throw Error('Invalid archive year');
-    return name==='players'?mergePlayers(base,supplement):mergeGames(base,supplement);
+    return mergeDetail(base,supplement,detail,name);
   }
-  globalThis.BeisbolArchive={load,mergePlayers,mergeGames,notice};
+  globalThis.BeisbolArchive={load,mergePlayers,mergeGames,mergeDetail,notice};
 })();

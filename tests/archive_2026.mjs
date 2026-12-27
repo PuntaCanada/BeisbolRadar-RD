@@ -32,3 +32,25 @@ assert.equal(games.games.filter(g=>g.date.startsWith('2026')).length,2429);
 assert.deepEqual(games.games.slice(0,2430),history.games);
 assert.throws(()=>archive.mergeGames(games,delta),/Duplicate/);
 console.log('958 players, 5100 player seasons, 4859 games; historical values and duplicate guards verified.');
+const detail=get('retrosheet-2026-detail');
+const full=archive.mergeDetail(base,delta,detail,'players');
+assert.equal(full.players.filter(p=>p.seasonTeams?.['2026']).length,139);
+assert.equal(full.players.filter(p=>p.seasonTeams?.['2026']&&historical.has(p.id)).length,111);
+assert.equal(full.players.filter(p=>p.seasonTeams?.['2026']?.length>1).length,14);
+assert.equal(archive.mergeDetail(history,delta,detail,'history').postseason.length,40);
+assert.throws(()=>archive.mergeDetail(base,delta,{...detail,teams:{}},'players'),/Invalid archive detail/);
+const vm=await import('node:vm');
+const context={Intl};
+const profileSource=fs.readFileSync(new URL('../public/player-profile.js',import.meta.url),'utf8').replace('root.BeisbolProfile=','root.testProfile={historyFor,careerSummary,teamHistory,registerEntry,honorData,honorNames,careerSummaryLabels};root.BeisbolProfile=');
+vm.runInNewContext(profileSource,context);
+const pf=context.testProfile;
+for(const p of full.players.filter(p=>p.seasonTeams)){
+  const r=pf.registerEntry(p);
+  assert.deepEqual(JSON.parse(JSON.stringify(pf.historyFor(p,r,pf.teamHistory)['2026'])),detail.teams[p.id]);
+  for(const lang of ['es','en','de','fr','it']){
+    const summary=pf.careerSummary(p,lang,r,pf.teamHistory,pf.honorData,pf.honorNames,pf.careerSummaryLabels);
+    assert.ok(summary?.text.includes('2026'),p.id+' '+lang);
+    for(const t of detail.teams[p.id])assert.ok(summary.text.includes(t[1]),p.id+' '+t[1]);
+  }
+}
+console.log('139 x 5 career summaries and 139 team histories verified.');

@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const source=fs.readFileSync(new URL('../public/stats.js',import.meta.url),'utf8');
 const archive=fs.readFileSync(new URL('../public/archive.js',import.meta.url),'utf8');
-const datasets=Object.fromEntries(['players','history','retrosheet-2026'].map(name=>[name,JSON.parse(fs.readFileSync(new URL('../public/data/'+name+'.json',import.meta.url),'utf8'))]));
+const datasets=Object.fromEntries(['players','history','retrosheet-2026','retrosheet-2026-detail'].map(name=>[name,JSON.parse(fs.readFileSync(new URL('../public/data/'+name+'.json',import.meta.url),'utf8'))]));
 // Minimal deterministic DOM for exercising the real script, handlers and data
 // without a browser executable. Visual and real browser tests remain separate.
 class Node {
@@ -58,7 +58,7 @@ for(const lang of ['es','en','de','fr','it']){
  const detail=await setup(lang,'players','?id=abadfe01');assert.equal(detail.get('player-spotlight').hidden,true);
  p.change('player-order','debut-old');let years=p.rows().map(r=>Number(r.children.at(-3).textContent));assert.deepEqual(years,[...years].sort((a,b)=>a-b));assert.equal(years[0],1956);
  p.change('player-order','HR');let hr=p.rows().map(r=>r.children[4].textContent).filter(v=>v!=='—').map(Number);assert.deepEqual(hr,[...hr].sort((a,b)=>b-a));
- const g=await setup(lang,'mlb');assert.equal(g.rows().length,2429);assert.deepEqual(g.get('game-season').options.map(o=>o.value),['2026','2025']);g.change('game-season','2025');g.change('game-team','NYA');g.change('game-month','06');
+ const g=await setup(lang,'mlb');assert.equal(g.rows().length,2429);assert.deepEqual(g.get('game-season').options.map(o=>o.value),['2026','2025']);g.change('game-competition','postseason');assert.equal(g.rows().length,40);g.change('game-season','2025');assert.equal(g.rows().length,0);g.change('game-competition','regular');g.change('game-team','NYA');g.change('game-month','06');
  assert.ok(g.rows().length>0);assert.ok(g.rows().every(r=>r.children[0].children[0].dateTime.startsWith('2025-06')&&r.children.slice(1,3).some(c=>c.textContent==='New York Yankees')));
  g.change('game-order','desc');let dates=g.rows().map(r=>r.children[0].children[0].dateTime);assert.deepEqual(dates,[...dates].sort().reverse());
  walk(g.main,n=>n.className==='filter-reset')[0].onclick();assert.equal(g.rows().length,2429);
