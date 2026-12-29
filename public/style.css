@@ -32,3 +32,5 @@
 .source-links .secondary{color:var(--accent);border-color:var(--line);background:var(--bg);overflow-wrap:anywhere}
 @media(max-width:700px){.club-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.current-links{grid-template-columns:repeat(2,minmax(0,1fr))}.fixture-list{grid-template-columns:1fr}.club-profile{padding:.65rem}.club-heading .monogram{width:36px;height:36px}.club-profile dl div{grid-template-columns:1fr;gap:0}.current-season p{margin-bottom:.55rem}}
 @media(max-width:390px){.club-grid{grid-template-columns:1fr}.current-links{grid-template-columns:1fr}.club-profile dl div{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.metrics strong{font-size:clamp(1.2rem,6vw,1.65rem)}}
+
+footer .footer-contact-link{color:inherit;text-decoration:underline}
