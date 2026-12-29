@@ -16,3 +16,10 @@ class Sponsorship(unittest.TestCase):
   self.assertIn("script-src 'self' https://static.cloudflareinsights.com/beacon.min.js;",h)
   self.assertIn("connect-src 'self' https://cloudflareinsights.com;",h)
   self.assertNotIn("'unsafe-inline'",h)
+
+ def test_footer_contact_uses_csp_safe_stylesheet(self):
+  for l in ('es','en','de','fr','it'):
+   h=(P/l/'index.html').read_text()
+   self.assertIn('class="footer-contact-link"',h)
+   self.assertNotIn('style="color:inherit;text-decoration:underline;"',h)
+  self.assertIn('footer .footer-contact-link{color:inherit;text-decoration:underline}',(P/'style.css').read_text())
